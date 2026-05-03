@@ -82,13 +82,19 @@ export default function Home() {
             <GlobalSearch />
             <div className="mt-2 flex flex-wrap justify-center gap-1.5 text-[11px] text-slate-500">
               <span>Try:</span>
-              {["present perfect", "phrasal verbs", "IELTS", "idioms"].map((q) => (
-                <button
-                  key={q}
+              {[
+                { label: "present perfect", to: "/lessons" },
+                { label: "phrasal verbs", to: "/learn/phrasal-verbs" },
+                { label: "IELTS", to: "/resources?q=IELTS" },
+                { label: "idioms", to: "/learn/idioms" },
+              ].map((q) => (
+                <Link
+                  key={q.label}
+                  to={q.to}
                   className="rounded-full border border-slate-200 bg-white px-2 py-0.5 hover:border-blue-500 hover:text-blue-600 transition-colors"
                 >
-                  {q}
-                </button>
+                  {q.label}
+                </Link>
               ))}
             </div>
           </div>
