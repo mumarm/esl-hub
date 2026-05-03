@@ -18,7 +18,7 @@ export default function LessonsIndex() {
   const progressPercent = Math.round((completedLessons.length / totalLessons) * 100);
 
   return (
-    <PageShell active="lessons" showLessonsDropdown>
+    <PageShell active="lessons">
       <div className="flex flex-wrap items-end justify-between gap-4 animate-in fade-in slide-in-from-bottom-4 duration-500">
         <div>
           <span className="text-xs font-semibold uppercase tracking-wide text-blue-600">

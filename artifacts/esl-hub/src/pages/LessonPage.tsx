@@ -13,21 +13,16 @@ export default function LessonPage() {
   const mod = MODULES.find(m => m.slug === moduleSlug);
 
   const [answers, setAnswers] = useState<Record<number, number>>({});
-  const [completed, setCompleted] = useState(false);
+  const [completedSet, setCompletedSet] = useState<string[]>([]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
     setAnswers({});
-    if (lessonSlug) {
-      const stored = localStorage.getItem("esl_hub_completed_lessons");
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        setCompleted(parsed.includes(lessonSlug));
-      } else {
-        setCompleted(false);
-      }
-    }
+    const stored = localStorage.getItem("esl_hub_completed_lessons");
+    setCompletedSet(stored ? JSON.parse(stored) : []);
   }, [lessonSlug]);
+
+  const completed = !!lessonSlug && completedSet.includes(lessonSlug);
 
   if (!lesson || !mod) {
     return (
@@ -46,13 +41,13 @@ export default function LessonPage() {
 
   const handleMarkComplete = () => {
     const stored = localStorage.getItem("esl_hub_completed_lessons");
-    let parsed: string[] = stored ? JSON.parse(stored) : [];
+    const parsed: string[] = stored ? JSON.parse(stored) : [];
     if (!parsed.includes(lesson.slug)) {
       parsed.push(lesson.slug);
       localStorage.setItem("esl_hub_completed_lessons", JSON.stringify(parsed));
-      setCompleted(true);
+      setCompletedSet(parsed);
     }
-    
+
     if (nextLesson) {
       navigate(`/lessons/${moduleSlug}/${nextLesson.slug}`);
     } else {
@@ -228,8 +223,8 @@ export default function LessonPage() {
             <ul className="mt-4 space-y-1">
               {mod.lessons.map((l, i) => {
                 const isCurrent = i === lessonIndex;
-                const isCompleted = completed || l.slug !== lesson.slug; // Simplified logic just for appearance
-                
+                const isCompleted = completedSet.includes(l.slug);
+
                 return (
                   <li key={l.slug}>
                     <Link
@@ -242,10 +237,14 @@ export default function LessonPage() {
                     >
                       <span
                         className={`grid h-4 w-4 place-items-center rounded-full text-[10px] flex-shrink-0 transition-colors ${
-                          isCurrent ? "bg-blue-600 text-white" : "bg-slate-200 text-slate-600"
+                          isCurrent
+                            ? "bg-blue-600 text-white"
+                            : isCompleted
+                              ? "bg-green-500 text-white"
+                              : "bg-slate-200 text-slate-600"
                         }`}
                       >
-                        {i + 1}
+                        {isCompleted && !isCurrent ? "✓" : i + 1}
                       </span>
                       <span className="truncate">{l.title}</span>
                     </Link>

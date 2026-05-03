@@ -81,13 +81,23 @@ export default function LearnSection() {
   const [search, setSearch] = useState("");
   const [showBookmarked, setShowBookmarked] = useState(false);
   const [bookmarks, setBookmarks] = useState<string[]>([]);
+  const [activeCategory, setActiveCategory] = useState<string>("All");
+  const [activeLevel, setActiveLevel] = useState<string>("All");
 
   useEffect(() => {
     const stored = localStorage.getItem("esl_hub_bookmarks");
     if (stored) {
       setBookmarks(JSON.parse(stored));
     }
-  }, []);
+    const url = new URL(window.location.href);
+    const q = url.searchParams.get("q");
+    if (q) setSearch(q);
+  }, [sectionSlug]);
+
+  useEffect(() => {
+    setActiveCategory("All");
+    setActiveLevel("All");
+  }, [sectionSlug]);
 
   const toggleBookmark = (id: string) => {
     const newBookmarks = bookmarks.includes(id) 
@@ -99,12 +109,18 @@ export default function LearnSection() {
 
   if (!typeInfo) return <PageShell><div>Not found</div></PageShell>;
 
-  const cards = FLASHCARDS.filter(c => c.section === sectionSlug)
+  const sectionCards = FLASHCARDS.filter(c => c.section === sectionSlug);
+  const sectionCategories = ["All", ...Array.from(new Set(sectionCards.map(c => c.category)))];
+  const sectionLevels = ["All", ...Array.from(new Set(sectionCards.map(c => c.level)))];
+
+  const cards = sectionCards
     .filter(c => !showBookmarked || bookmarks.includes(c.id))
+    .filter(c => activeCategory === "All" || c.category === activeCategory)
+    .filter(c => activeLevel === "All" || c.level === activeLevel)
     .filter(c => !search || c.front.toLowerCase().includes(search.toLowerCase()) || c.back.toLowerCase().includes(search.toLowerCase()));
 
   return (
-    <PageShell active="learn" showLearnDropdown>
+    <PageShell active="learn">
       <div className="mb-6">
         <Link to="/learn" className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">
           <ArrowLeft className="h-4 w-4" /> Back to all decks
@@ -142,6 +158,52 @@ export default function LearnSection() {
             <Bookmark className={`h-4 w-4 ${showBookmarked ? "fill-violet-500" : ""}`} /> 
             Bookmarked ({bookmarks.filter(id => FLASHCARDS.find(c => c.id === id)?.section === sectionSlug).length})
           </button>
+        </div>
+
+        {sectionCategories.length > 2 && (
+          <div className="border-t border-slate-100 pt-3">
+            <div className="mb-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500">Category</div>
+            <div className="flex flex-wrap gap-1.5">
+              {sectionCategories.map((cat) => (
+                <button
+                  key={cat}
+                  onClick={() => setActiveCategory(cat)}
+                  className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
+                    activeCategory === cat
+                      ? "border-violet-500 bg-violet-500 text-white"
+                      : "border-slate-200 bg-white text-slate-700 hover:border-violet-300"
+                  }`}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {sectionLevels.length > 2 && (
+          <div className="border-t border-slate-100 pt-3">
+            <div className="mb-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500">Level</div>
+            <div className="flex flex-wrap gap-1.5">
+              {sectionLevels.map((lvl) => (
+                <button
+                  key={lvl}
+                  onClick={() => setActiveLevel(lvl)}
+                  className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
+                    activeLevel === lvl
+                      ? "border-blue-500 bg-blue-500 text-white"
+                      : "border-slate-200 bg-white text-slate-700 hover:border-blue-300"
+                  }`}
+                >
+                  {lvl}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <div className="border-t border-slate-100 pt-3 text-xs text-slate-500">
+          Showing <span className="font-medium text-slate-700">{cards.length}</span> of {sectionCards.length} cards
         </div>
       </div>
 

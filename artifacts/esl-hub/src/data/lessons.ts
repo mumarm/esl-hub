@@ -36,7 +36,6 @@ export interface ModuleData {
   lessons: LessonData[];
 }
 
-// Color palette for visual sentence tokens
 const C = {
   noun: "bg-blue-500",
   pronoun: "bg-violet-500",
@@ -267,6 +266,18 @@ const MOD_A: LessonData[] = [
       { heading: "Determiners", body: "Articles: a/an (indefinite), the (definite), zero article (general/uncountable). Demonstratives: this, that, these, those. Quantifiers: some, any, much, many, a lot of, few, little." },
       { heading: "Interjections", body: "Short words showing emotion: Oh! Wow! Ouch! Hey! They are usually followed by a comma or exclamation mark and stand alone grammatically." },
     ],
+    visual_sentence: {
+      sentence: "Wow! That clever boy found an answer.",
+      tokens: [
+        { word: "Wow!", pos: "Interjection", color: C.adv },
+        { word: "That", pos: "Demonstrative", color: C.det },
+        { word: "clever", pos: "Adjective", color: C.adj },
+        { word: "boy", pos: "Noun", color: C.noun },
+        { word: "found", pos: "Verb", color: C.verb },
+        { word: "an", pos: "Article", color: C.det },
+        { word: "answer", pos: "Noun", color: C.noun },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "Choose the article: I saw ___ honest man.", options: ["a", "an", "the", "(none)"], answer: 1 },
       { type: "mcq", question: "Use ___ for a specific item we already know.", options: ["a", "an", "the", "some"], answer: 2 },
@@ -276,7 +287,15 @@ const MOD_A: LessonData[] = [
   },
 ];
 
-const tense = (id: string, title: string, level: string, formula: string, when: string, vs?: { sentence: string; tokens: VisualToken[] }, exs?: LessonExercise[]): LessonData => ({
+const tense = (
+  id: string,
+  title: string,
+  level: string,
+  formula: string,
+  when: string,
+  vs: { sentence: string; tokens: VisualToken[] },
+  exs: LessonExercise[],
+): LessonData => ({
   id, slug: id, title,
   module: "Tenses", moduleSlug: "tenses", level,
   objectives: [
@@ -290,7 +309,7 @@ const tense = (id: string, title: string, level: string, formula: string, when: 
     { heading: "Form", body: `Use the structure: ${formula}. To make negatives, add the appropriate auxiliary + 'not'. To make questions, invert subject and auxiliary.` },
   ],
   visual_sentence: vs,
-  exercises: exs || [],
+  exercises: exs,
   related_resources: ["Perfect English Grammar", "English Page"],
 });
 
@@ -353,7 +372,14 @@ const MOD_B: LessonData[] = [
   tense("present-perfect-continuous", "Present Perfect Continuous", "B1-B2",
     "S + has/have + been + V-ing",
     "An action that started in the past and continues to now, or just stopped, with emphasis on duration. Signal words: for, since, all day, lately.",
-    undefined,
+    {
+      sentence: "She has been studying for three hours.",
+      tokens: [
+        { word: "She", pos: "Pronoun", color: C.pronoun },
+        { word: "has been studying", pos: "Pres. perf. continuous", color: C.verb },
+        { word: "for three hours", pos: "Duration", color: C.adv },
+      ],
+    },
     [
       { type: "mcq", question: "I ___ here for two hours.", options: ["wait", "have waited", "have been waiting", "am waiting"], answer: 2 },
       { type: "mcq", question: "Best signal word:", options: ["yesterday", "all morning", "next week", "usually"], answer: 1 },
@@ -381,7 +407,16 @@ const MOD_B: LessonData[] = [
   tense("past-continuous", "Past Continuous", "B1",
     "S + was/were + V-ing",
     "An action in progress at a specific past moment, or interrupted by another past action. Signal words: while, when, at 8 pm yesterday.",
-    undefined,
+    {
+      sentence: "I was reading when the phone rang.",
+      tokens: [
+        { word: "I", pos: "Pronoun", color: C.pronoun },
+        { word: "was reading", pos: "Past continuous", color: C.verb },
+        { word: "when", pos: "Conjunction", color: C.conj },
+        { word: "the phone", pos: "Subject", color: C.noun },
+        { word: "rang", pos: "Past simple", color: C.verb },
+      ],
+    },
     [
       { type: "mcq", question: "I ___ TV when she called.", options: ["watch", "watched", "was watching", "have watched"], answer: 2 },
       { type: "mcq", question: "While he ___, the phone rang.", options: ["sleeps", "slept", "was sleeping", "is sleeping"], answer: 2 },
@@ -391,7 +426,14 @@ const MOD_B: LessonData[] = [
   tense("past-perfect", "Past Perfect", "B2",
     "S + had + V3",
     "An action completed BEFORE another past action. Signal words: by the time, before, after, already, just, never (in the past).",
-    undefined,
+    {
+      sentence: "By 8 pm, they had already left.",
+      tokens: [
+        { word: "By 8 pm", pos: "Time marker", color: C.adv },
+        { word: "they", pos: "Pronoun", color: C.pronoun },
+        { word: "had already left", pos: "Past perfect", color: C.verb },
+      ],
+    },
     [
       { type: "mcq", question: "When I arrived, the train ___.", options: ["leaves", "left", "had left", "has left"], answer: 2 },
       { type: "mcq", question: "She ___ never ___ sushi before.", options: ["has / eaten", "had / eaten", "have / eaten", "did / eat"], answer: 1 },
@@ -401,7 +443,16 @@ const MOD_B: LessonData[] = [
   tense("past-perfect-continuous", "Past Perfect Continuous", "B2-C1",
     "S + had + been + V-ing",
     "Duration of an action up to a point in the past. Signal words: for, since, before, by the time.",
-    undefined,
+    {
+      sentence: "He had been working there for ten years before he retired.",
+      tokens: [
+        { word: "He", pos: "Pronoun", color: C.pronoun },
+        { word: "had been working", pos: "Past perf. continuous", color: C.verb },
+        { word: "there", pos: "Adverb of place", color: C.adv },
+        { word: "for ten years", pos: "Duration", color: C.adv },
+        { word: "before he retired", pos: "Subordinate clause", color: C.conj },
+      ],
+    },
     [
       { type: "mcq", question: "She ___ for an hour before he arrived.", options: ["waited", "was waiting", "had been waiting", "has waited"], answer: 2 },
       { type: "mcq", question: "Pick the signal phrase:", options: ["right now", "before that", "every day", "at the moment"], answer: 1 },
@@ -411,7 +462,15 @@ const MOD_B: LessonData[] = [
   tense("simple-future", "Simple Future (will / going to)", "A2-B1",
     "S + will + V1 / S + am-is-are going to + V1",
     "WILL: predictions, promises, spontaneous decisions. GOING TO: plans, intentions, evidence-based predictions.",
-    undefined,
+    {
+      sentence: "We will travel to Italy next summer.",
+      tokens: [
+        { word: "We", pos: "Pronoun", color: C.pronoun },
+        { word: "will travel", pos: "Future simple", color: C.verb },
+        { word: "to Italy", pos: "Prep. phrase", color: C.prep },
+        { word: "next summer", pos: "Time adverb", color: C.adv },
+      ],
+    },
     [
       { type: "mcq", question: "Look at those clouds! It ___ rain.", options: ["will", "is going to", "rains", "is raining"], answer: 1 },
       { type: "mcq", question: "I ___ help you carry that. (offer)", options: ["am going to", "will", "am", "do"], answer: 1 },
@@ -421,7 +480,15 @@ const MOD_B: LessonData[] = [
   tense("future-continuous", "Future Continuous", "B1-B2",
     "S + will be + V-ing",
     "An action in progress at a specific future time, or polite questions about future plans. Signal words: this time tomorrow, at 8 pm tonight.",
-    undefined,
+    {
+      sentence: "This time tomorrow, I will be flying to Tokyo.",
+      tokens: [
+        { word: "This time tomorrow", pos: "Time marker", color: C.adv },
+        { word: "I", pos: "Pronoun", color: C.pronoun },
+        { word: "will be flying", pos: "Future continuous", color: C.verb },
+        { word: "to Tokyo", pos: "Prep. phrase", color: C.prep },
+      ],
+    },
     [
       { type: "mcq", question: "This time tomorrow I ___ on the beach.", options: ["lie", "will lie", "will be lying", "am lying"], answer: 2 },
       { type: "mcq", question: "Polite question: ___ you ___ the car tonight?", options: ["Will / use", "Will / be using", "Are / using", "Do / use"], answer: 1 },
@@ -431,7 +498,15 @@ const MOD_B: LessonData[] = [
   tense("future-perfect", "Future Perfect", "B2",
     "S + will have + V3",
     "An action that will be completed BEFORE a specific future time. Signal words: by, by the time, before.",
-    undefined,
+    {
+      sentence: "By 2030, she will have graduated from university.",
+      tokens: [
+        { word: "By 2030", pos: "Future time marker", color: C.adv },
+        { word: "she", pos: "Pronoun", color: C.pronoun },
+        { word: "will have graduated", pos: "Future perfect", color: C.verb },
+        { word: "from university", pos: "Prep. phrase", color: C.prep },
+      ],
+    },
     [
       { type: "mcq", question: "By next year, I ___ here for ten years.", options: ["work", "will work", "will have worked", "had worked"], answer: 2 },
       { type: "mcq", question: "She ___ the book by Friday.", options: ["finished", "will finish", "will have finished", "has finished"], answer: 2 },
@@ -441,7 +516,16 @@ const MOD_B: LessonData[] = [
   tense("future-perfect-continuous", "Future Perfect Continuous", "C1",
     "S + will have been + V-ing",
     "Duration of an action up to a point in the future. Signal words: by, for, by the time.",
-    undefined,
+    {
+      sentence: "By June, they will have been living here for five years.",
+      tokens: [
+        { word: "By June", pos: "Future time marker", color: C.adv },
+        { word: "they", pos: "Pronoun", color: C.pronoun },
+        { word: "will have been living", pos: "Future perf. continuous", color: C.verb },
+        { word: "here", pos: "Adverb of place", color: C.adv },
+        { word: "for five years", pos: "Duration", color: C.adv },
+      ],
+    },
     [
       { type: "mcq", question: "By June, we ___ here for five years.", options: ["live", "will live", "will have been living", "have lived"], answer: 2 },
       { type: "mcq", question: "She ___ for the test for a month by Sunday.", options: ["studies", "has studied", "will have been studying", "studied"], answer: 2 },
@@ -451,7 +535,17 @@ const MOD_B: LessonData[] = [
   tense("tense-overview-timeline", "Tense Overview & Timeline", "B2",
     "All 12 tenses on one timeline",
     "Choosing the right tense depends on TIME (past/present/future) and ASPECT (simple/continuous/perfect/perfect-continuous). Compare and review all 12 forms together to feel the system as a whole.",
-    undefined,
+    {
+      sentence: "Past, present, and future actions live on one timeline.",
+      tokens: [
+        { word: "Past", pos: "Time (past)", color: C.adv },
+        { word: "present", pos: "Time (present)", color: C.adv },
+        { word: "future", pos: "Time (future)", color: C.adv },
+        { word: "actions", pos: "Noun", color: C.noun },
+        { word: "live", pos: "Verb", color: C.verb },
+        { word: "on one timeline", pos: "Prep. phrase", color: C.prep },
+      ],
+    },
     [
       { type: "mcq", question: "Which tense for: 'I ___ TV when she called.'?", options: ["Past Simple", "Past Continuous", "Past Perfect", "Present Perfect"], answer: 1 },
       { type: "mcq", question: "Which tense expresses duration up to now?", options: ["Simple Present", "Present Perfect Continuous", "Past Perfect", "Future Simple"], answer: 1 },
@@ -530,6 +624,15 @@ const MOD_D: LessonData[] = [
       { heading: "Backshift", body: "When the reporting verb is in the past (said, told), the reported verb usually shifts back: present → past, past → past perfect, will → would, can → could." },
       { heading: "Pronoun & time changes", body: "I → he/she, we → they, today → that day, yesterday → the previous day, tomorrow → the next day, here → there." },
     ],
+    visual_sentence: {
+      sentence: "She said that she was tired.",
+      tokens: [
+        { word: "She", pos: "Reporter (pronoun)", color: C.pronoun },
+        { word: "said", pos: "Reporting verb", color: C.verb },
+        { word: "that", pos: "Conjunction", color: C.conj },
+        { word: "she was tired", pos: "Reported clause (backshifted)", color: C.verb },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "Direct: 'I am tired.' → She said ___.", options: ["she is tired", "she was tired", "she has been tired", "she will be tired"], answer: 1 },
       { type: "mcq", question: "Direct: 'I will call you.' → He said ___.", options: ["he will call me", "he would call me", "he calls me", "he has called me"], answer: 1 },
@@ -549,6 +652,15 @@ const MOD_D: LessonData[] = [
       { heading: "Yes/No questions", body: "Use 'if' or 'whether'. 'Are you tired?' → She asked if I was tired." },
       { heading: "Wh-questions", body: "Keep the question word, but use STATEMENT word order. 'Where do you live?' → She asked where I lived. (NOT 'where did I live')" },
     ],
+    visual_sentence: {
+      sentence: "He asked where I lived.",
+      tokens: [
+        { word: "He", pos: "Reporter", color: C.pronoun },
+        { word: "asked", pos: "Reporting verb", color: C.verb },
+        { word: "where", pos: "Question word", color: C.conj },
+        { word: "I lived", pos: "Statement word order", color: C.verb },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "'Do you like coffee?' → He asked ___.", options: ["if I liked coffee", "do I like coffee", "if did I like coffee", "if I like coffee"], answer: 0 },
       { type: "mcq", question: "'Where are you from?' → She asked ___.", options: ["where am I from", "where I was from", "where was I from", "from where I was"], answer: 1 },
@@ -568,6 +680,15 @@ const MOD_D: LessonData[] = [
       { heading: "Commands and requests", body: "'Sit down.' → He told me to sit down. 'Please open the window.' → She asked me to open the window. Use 'not + to' for negatives: He told me not to be late." },
       { heading: "Exclamations", body: "'What a beautiful day!' → She exclaimed that it was a beautiful day." },
     ],
+    visual_sentence: {
+      sentence: "The teacher told us to be quiet.",
+      tokens: [
+        { word: "The teacher", pos: "Reporter (subject)", color: C.noun },
+        { word: "told", pos: "Reporting verb", color: C.verb },
+        { word: "us", pos: "Object", color: C.pronoun },
+        { word: "to be quiet", pos: "to-infinitive command", color: C.verb },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "'Close the door.' → He told me ___.", options: ["close the door", "to close the door", "closing the door", "that I closed the door"], answer: 1 },
       { type: "mcq", question: "'Don't speak.' → She asked me ___.", options: ["not to speak", "to not speak", "no speaking", "don't speak"], answer: 0 },
@@ -590,6 +711,14 @@ const MOD_E: LessonData[] = [
     content_sections: [
       { heading: "Facts and truths", body: "The zero conditional describes things that are always true: 'If you heat water to 100°C, it boils.' You can replace 'if' with 'when' with the same meaning." },
     ],
+    visual_sentence: {
+      sentence: "If you heat water, it boils.",
+      tokens: [
+        { word: "If", pos: "Conditional", color: C.conj },
+        { word: "you heat water", pos: "Condition (present)", color: C.verb },
+        { word: "it boils", pos: "Result (present)", color: C.verb },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "If you heat ice, it ___.", options: ["melts", "will melt", "would melt", "is melting"], answer: 0 },
       { type: "mcq", question: "Zero conditional describes:", options: ["future plans", "wishes", "general truths", "polite requests"], answer: 2 },
@@ -609,6 +738,16 @@ const MOD_E: LessonData[] = [
     content_sections: [
       { heading: "Real future possibility", body: "Used when something is likely to happen: 'If it rains, we will stay inside.' The if-clause uses present (NOT will)." },
     ],
+    visual_sentence: {
+      sentence: "If it rains, we will stay inside.",
+      tokens: [
+        { word: "If", pos: "Conditional", color: C.conj },
+        { word: "it rains", pos: "Condition (present)", color: C.verb },
+        { word: "we", pos: "Pronoun", color: C.pronoun },
+        { word: "will stay", pos: "Result (will + V1)", color: C.verb },
+        { word: "inside", pos: "Adverb", color: C.adv },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "If it rains, we ___ at home.", options: ["stay", "will stay", "would stay", "stayed"], answer: 1 },
       { type: "mcq", question: "If you ___ hard, you will pass.", options: ["study", "will study", "studied", "studying"], answer: 0 },
@@ -628,6 +767,16 @@ const MOD_E: LessonData[] = [
     content_sections: [
       { heading: "Unreal present", body: "Used to talk about hypothetical situations: 'If I won the lottery, I would travel the world.' Use 'were' for all subjects: 'If I were you...'" },
     ],
+    visual_sentence: {
+      sentence: "If I were rich, I would travel the world.",
+      tokens: [
+        { word: "If", pos: "Conditional", color: C.conj },
+        { word: "I were rich", pos: "Unreal condition (past)", color: C.verb },
+        { word: "I", pos: "Pronoun", color: C.pronoun },
+        { word: "would travel", pos: "Result (would + V1)", color: C.verb },
+        { word: "the world", pos: "Object", color: C.obj },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "If I ___ rich, I would help others.", options: ["am", "was", "were", "will be"], answer: 2 },
       { type: "mcq", question: "If I won the lottery, I ___ buy a house.", options: ["will", "would", "won't", "have"], answer: 1 },
@@ -648,6 +797,15 @@ const MOD_E: LessonData[] = [
       { heading: "Unreal past", body: "Used to imagine different past outcomes: 'If I had studied harder, I would have passed.' (But I didn't, so I didn't.)" },
       { heading: "Mixed conditionals", body: "Combine clauses for past condition + present result: 'If I had taken that job, I would be in Paris now.'" },
     ],
+    visual_sentence: {
+      sentence: "If she had studied, she would have passed.",
+      tokens: [
+        { word: "If", pos: "Conditional", color: C.conj },
+        { word: "she had studied", pos: "Unreal past condition", color: C.verb },
+        { word: "she", pos: "Pronoun", color: C.pronoun },
+        { word: "would have passed", pos: "Unreal past result", color: C.verb },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "If I ___ harder, I would have passed.", options: ["study", "studied", "had studied", "would study"], answer: 2 },
       { type: "mcq", question: "If she had left earlier, she ___ the train.", options: ["would catch", "caught", "would have caught", "had caught"], answer: 2 },
@@ -669,6 +827,15 @@ const MOD_F: LessonData[] = [
     content_sections: [
       { heading: "Tricky cases", body: "With either/or and neither/nor, the verb agrees with the nearer subject. Collective nouns (team, family) take a singular verb in American English. 'There is + singular' / 'There are + plural'." },
     ],
+    visual_sentence: {
+      sentence: "The team is playing well today.",
+      tokens: [
+        { word: "The team", pos: "Collective noun (singular)", color: C.noun },
+        { word: "is playing", pos: "Singular verb", color: C.verb },
+        { word: "well", pos: "Adverb", color: C.adv },
+        { word: "today", pos: "Adverb of time", color: C.adv },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "The team ___ playing well.", options: ["is", "are", "be", "were"], answer: 0 },
       { type: "mcq", question: "Neither John nor his friends ___ here.", options: ["is", "are", "was", "be"], answer: 1 },
@@ -687,6 +854,18 @@ const MOD_F: LessonData[] = [
     content_sections: [
       { heading: "Rules", body: "Use 'a/an' for any one of many (a book, an apple). Use 'the' when both speaker and listener know the specific item. Use no article for general plural or uncountable nouns: 'I love music.'" },
     ],
+    visual_sentence: {
+      sentence: "The cat sat on a soft cushion.",
+      tokens: [
+        { word: "The", pos: "Definite article", color: C.det },
+        { word: "cat", pos: "Noun", color: C.noun },
+        { word: "sat", pos: "Verb", color: C.verb },
+        { word: "on", pos: "Preposition", color: C.prep },
+        { word: "a", pos: "Indefinite article", color: C.det },
+        { word: "soft", pos: "Adjective", color: C.adj },
+        { word: "cushion", pos: "Noun", color: C.noun },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "I bought ___ apple and ___ banana.", options: ["a / a", "an / a", "the / the", "an / the"], answer: 1 },
       { type: "mcq", question: "He plays ___ guitar.", options: ["a", "an", "the", "(no article)"], answer: 2 },
@@ -705,6 +884,16 @@ const MOD_F: LessonData[] = [
     content_sections: [
       { heading: "Common modals", body: "Can/could (ability, permission). May/might (possibility, polite permission). Must / have to (obligation). Should / ought to (advice). Will / would (future / polite). Shall (offers)." },
     ],
+    visual_sentence: {
+      sentence: "You should call your mother today.",
+      tokens: [
+        { word: "You", pos: "Pronoun", color: C.pronoun },
+        { word: "should", pos: "Modal (advice)", color: C.aux },
+        { word: "call", pos: "Main verb", color: C.verb },
+        { word: "your mother", pos: "Object", color: C.obj },
+        { word: "today", pos: "Adverb of time", color: C.adv },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "You ___ smoke here. (prohibition)", options: ["must not", "don't have to", "should", "could"], answer: 0 },
       { type: "mcq", question: "I ___ swim when I was five.", options: ["can", "could", "may", "must"], answer: 1 },
@@ -724,6 +913,17 @@ const MOD_F: LessonData[] = [
       { heading: "Common patterns", body: "Gerund verbs: enjoy, avoid, finish, suggest, mind, consider. Infinitive verbs: want, need, hope, decide, plan, agree." },
       { heading: "Meaning changes", body: "'Stop smoking' = quit. 'Stop to smoke' = pause to have one. 'Remember to lock' (do it) vs. 'remember locking' (recall doing)." },
     ],
+    visual_sentence: {
+      sentence: "She enjoys swimming but wants to rest.",
+      tokens: [
+        { word: "She", pos: "Pronoun", color: C.pronoun },
+        { word: "enjoys", pos: "Gerund-taking verb", color: C.verb },
+        { word: "swimming", pos: "Gerund", color: C.verb },
+        { word: "but", pos: "Conjunction", color: C.conj },
+        { word: "wants", pos: "Infinitive-taking verb", color: C.verb },
+        { word: "to rest", pos: "to-infinitive", color: C.verb },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "I enjoy ___ to music.", options: ["listen", "to listen", "listening", "listened"], answer: 2 },
       { type: "mcq", question: "She decided ___ early.", options: ["leave", "to leave", "leaving", "left"], answer: 1 },
@@ -743,6 +943,16 @@ const MOD_F: LessonData[] = [
       { heading: "Defining vs. non-defining", body: "Defining clauses identify the noun (no commas): 'The man who called is my uncle.' Non-defining add extra info (use commas): 'My uncle, who lives in Rome, called.'" },
       { heading: "Choosing pronouns", body: "Who → people. Which → things. That → people or things (defining only). Whose → possession. Where → places. When → times." },
     ],
+    visual_sentence: {
+      sentence: "The book that I read was excellent.",
+      tokens: [
+        { word: "The book", pos: "Main noun", color: C.noun },
+        { word: "that", pos: "Relative pronoun", color: C.pronoun },
+        { word: "I read", pos: "Defining clause", color: C.verb },
+        { word: "was", pos: "Linking verb", color: C.verb },
+        { word: "excellent", pos: "Adjective", color: C.adj },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "The book ___ I read was great.", options: ["who", "which", "whose", "where"], answer: 1 },
       { type: "mcq", question: "The man ___ wallet I found called me.", options: ["who", "which", "whose", "that"], answer: 2 },
@@ -762,6 +972,16 @@ const MOD_F: LessonData[] = [
       { heading: "Top confusable pairs", body: "affect (verb) vs. effect (noun); its (possessive) vs. it's (it is); much (uncountable) vs. many (countable); since (point in time) vs. for (duration); borrow (take) vs. lend (give)." },
       { heading: "Tense traps", body: "Native speakers expect present perfect with 'since/for/yet/already', simple past with 'yesterday/ago', and present continuous (not simple) for actions happening right now." },
     ],
+    visual_sentence: {
+      sentence: "I have lived here since 2020, not for 2020.",
+      tokens: [
+        { word: "I", pos: "Pronoun", color: C.pronoun },
+        { word: "have lived", pos: "Present perfect", color: C.verb },
+        { word: "here", pos: "Adverb of place", color: C.adv },
+        { word: "since 2020", pos: "Correct: point in time", color: C.adj },
+        { word: "not for 2020", pos: "Wrong: 'for' = duration", color: C.adv },
+      ],
+    },
     exercises: [
       { type: "mcq", question: "How does sleep ___ your mood?", options: ["effect", "affect", "affected", "effected"], answer: 1 },
       { type: "mcq", question: "I've worked here ___ 2020.", options: ["for", "since", "during", "from"], answer: 1 },

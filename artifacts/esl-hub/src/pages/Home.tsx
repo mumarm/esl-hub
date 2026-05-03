@@ -1,8 +1,11 @@
-import React from "react";
+import React, { useMemo, useState } from "react";
 import { PageShell } from "../components/layout/PageShell";
 import { GlobalSearch } from "../components/ui/GlobalSearch";
-import { ArrowRight, BookOpen, Globe, Layers, Sparkles, GraduationCap, Library } from "lucide-react";
+import { ArrowRight, BookOpen, Globe, Layers, Sparkles, GraduationCap, Library, Lightbulb, Shuffle } from "lucide-react";
 import { Link } from "react-router-dom";
+import { FLASHCARDS } from "../data/learn";
+
+const FACT_CARDS = FLASHCARDS.filter((c) => c.section === "facts");
 
 const SECTIONS = [
   {
@@ -41,8 +44,23 @@ const FEATURES = [
 ];
 
 export default function Home() {
+  const initialFact = useMemo(
+    () => FACT_CARDS[Math.floor(Math.random() * Math.max(FACT_CARDS.length, 1))],
+    [],
+  );
+  const [fact, setFact] = useState(initialFact);
+
+  const shuffleFact = () => {
+    if (FACT_CARDS.length < 2) return;
+    let next = fact;
+    while (next.id === fact.id) {
+      next = FACT_CARDS[Math.floor(Math.random() * FACT_CARDS.length)];
+    }
+    setFact(next);
+  };
+
   return (
-    <PageShell active="home" showLessonsDropdown showLearnDropdown>
+    <PageShell active="home">
       {/* HERO */}
       <section className="rounded-lg border border-slate-200 bg-white p-10 shadow-sm animate-in fade-in slide-in-from-bottom-4 duration-700">
         <div className="mx-auto max-w-3xl text-center">
@@ -106,6 +124,33 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      {/* DID YOU KNOW? FACTS TEASER */}
+      {fact && (
+        <section className="mt-12 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200">
+          <div className="rounded-lg border border-amber-200 bg-amber-50/60 p-6 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-amber-700">
+              <Lightbulb className="h-4 w-4" /> Did you know?
+            </div>
+            <p className="mt-3 text-lg leading-relaxed text-slate-800">{fact.back}</p>
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+              <button
+                type="button"
+                onClick={shuffleFact}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-amber-300 bg-white px-3 py-1.5 text-sm font-medium text-amber-700 hover:bg-amber-100 transition-colors"
+              >
+                <Shuffle className="h-3.5 w-3.5" /> Show another
+              </button>
+              <Link
+                to="/learn/facts"
+                className="inline-flex items-center gap-1 text-sm font-medium text-amber-700 hover:text-amber-900"
+              >
+                See all {FACT_CARDS.length} facts <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* FEATURE STRIP */}
       <section className="mt-12 grid gap-6 rounded-lg border border-slate-200 bg-white p-6 sm:grid-cols-3 sm:p-8 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">

@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 export default function Learn() {
   return (
-    <PageShell active="learn" showLearnDropdown>
+    <PageShell active="learn">
       <div className="animate-in fade-in slide-in-from-bottom-4 duration-500">
         <span className="text-xs font-semibold uppercase tracking-wide text-violet-600">
           Section 3 of 3
