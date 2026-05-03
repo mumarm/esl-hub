@@ -12,12 +12,14 @@ export default function LessonPage() {
   const lesson = getLesson(moduleSlug || "", lessonSlug || "");
   const mod = MODULES.find(m => m.slug === moduleSlug);
 
-  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [selections, setSelections] = useState<Record<number, number>>({});
+  const [submitted, setSubmitted] = useState<Record<number, boolean>>({});
   const [completedSet, setCompletedSet] = useState<string[]>([]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    setAnswers({});
+    setSelections({});
+    setSubmitted({});
     const stored = localStorage.getItem("esl_hub_completed_lessons");
     setCompletedSet(stored ? JSON.parse(stored) : []);
   }, [lessonSlug]);
@@ -121,24 +123,27 @@ export default function LessonPage() {
 
               <div className="space-y-4">
                 {lesson.exercises.map((ex, ei) => {
-                  const answered = answers[ei] !== undefined;
-                  const correct = answers[ei] === ex.answer;
+                  const selected = selections[ei];
+                  const isSubmitted = !!submitted[ei];
+                  const correct = selected === ex.answer;
 
                   return (
-                    <div key={ei} className={`rounded-lg border bg-white p-5 transition-colors ${answered ? (correct ? 'border-green-300' : 'border-red-300') : 'border-slate-200'}`}>
+                    <div key={ei} className={`rounded-lg border bg-white p-5 transition-colors ${isSubmitted ? (correct ? 'border-green-300' : 'border-red-300') : 'border-slate-200'}`}>
                       <div className="text-sm font-medium text-slate-900">
                         {ei + 1}. {ex.question}
                       </div>
                       <div className="mt-3 grid gap-2">
                         {ex.options.map((opt, oi) => {
-                          const isSelected = answers[ei] === oi;
+                          const isSelected = selected === oi;
                           const isCorrectOption = oi === ex.answer;
-                          
+
                           let optionClass = "border-slate-200 hover:border-blue-400 hover:bg-blue-50/40";
-                          if (answered) {
+                          if (isSubmitted) {
                             if (isCorrectOption) optionClass = "border-green-500 bg-green-50 text-green-800";
                             else if (isSelected && !isCorrectOption) optionClass = "border-red-500 bg-red-50 text-red-800";
                             else optionClass = "border-slate-200 opacity-50";
+                          } else if (isSelected) {
+                            optionClass = "border-blue-500 bg-blue-50 text-blue-800";
                           }
 
                           return (
@@ -149,16 +154,55 @@ export default function LessonPage() {
                               <input
                                 type="radio"
                                 name={`q${ei}`}
-                                disabled={answered}
+                                disabled={isSubmitted}
                                 checked={isSelected}
-                                onChange={() => setAnswers(prev => ({ ...prev, [ei]: oi }))}
+                                onChange={() => setSelections(prev => ({ ...prev, [ei]: oi }))}
                                 className="accent-blue-600"
                               />
                               <span>{opt}</span>
-                              {answered && isCorrectOption && <CheckCircle2 className="ml-auto h-4 w-4 text-green-600" />}
+                              {isSubmitted && isCorrectOption && <CheckCircle2 className="ml-auto h-4 w-4 text-green-600" />}
                             </label>
                           );
                         })}
+                      </div>
+
+                      <div className="mt-4 flex items-center justify-between gap-3">
+                        {!isSubmitted ? (
+                          <button
+                            type="button"
+                            disabled={selected === undefined}
+                            onClick={() => setSubmitted(prev => ({ ...prev, [ei]: true }))}
+                            className="rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-medium text-white transition-colors hover:bg-blue-700 disabled:cursor-not-allowed disabled:bg-slate-300"
+                          >
+                            Submit answer
+                          </button>
+                        ) : (
+                          <>
+                            <span
+                              className={`text-xs font-medium ${correct ? "text-green-700" : "text-red-700"}`}
+                            >
+                              {correct
+                                ? "Correct!"
+                                : `Not quite. The correct answer is "${ex.options[ex.answer]}".`}
+                            </span>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setSubmitted(prev => {
+                                  const { [ei]: _, ...rest } = prev;
+                                  return rest;
+                                });
+                                setSelections(prev => {
+                                  const { [ei]: _, ...rest } = prev;
+                                  return rest;
+                                });
+                              }}
+                              className="text-xs font-medium text-slate-500 hover:text-blue-600"
+                            >
+                              Try again
+                            </button>
+                          </>
+                        )}
                       </div>
                     </div>
                   );

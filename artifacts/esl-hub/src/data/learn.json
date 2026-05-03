@@ -1,0 +1,2881 @@
+{
+  "flashcards": [
+    {
+      "id": "c1",
+      "front": "Commute",
+      "back": "To travel between home and work regularly.",
+      "example": "She commutes to the city by train.",
+      "level": "B1",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c2",
+      "front": "Purchase",
+      "back": "To buy something, usually formal.",
+      "example": "I purchased a new laptop yesterday.",
+      "level": "B1",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c3",
+      "front": "Postpone",
+      "back": "To delay an event to a later time.",
+      "example": "We had to postpone the meeting until next week.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c4",
+      "front": "Hesitate",
+      "back": "To pause before doing something.",
+      "example": "Don't hesitate to ask for help.",
+      "level": "B1",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c5",
+      "front": "Accomplish",
+      "back": "To successfully complete something.",
+      "example": "She accomplished her goal of running a marathon.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c6",
+      "front": "Negotiate",
+      "back": "To discuss to reach an agreement.",
+      "example": "They negotiated the contract for hours.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c7",
+      "front": "Struggle",
+      "back": "To make a great effort against difficulty.",
+      "example": "He struggled to keep up with the class.",
+      "level": "B1",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c8",
+      "front": "Attempt",
+      "back": "To try to do something.",
+      "example": "She attempted to climb the mountain.",
+      "level": "B1",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c9",
+      "front": "Recommend",
+      "back": "To suggest something as good.",
+      "example": "I recommend this book — it's excellent.",
+      "level": "B1",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c10",
+      "front": "Participate",
+      "back": "To take part in something.",
+      "example": "All students participated in the discussion.",
+      "level": "B1",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c11",
+      "front": "Pursue",
+      "back": "To follow or chase a goal.",
+      "example": "She decided to pursue a career in medicine.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c12",
+      "front": "Encounter",
+      "back": "To meet unexpectedly.",
+      "example": "We encountered some difficulties on the trip.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c13",
+      "front": "Establish",
+      "back": "To set up or create something.",
+      "example": "The company was established in 1995.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c14",
+      "front": "Maintain",
+      "back": "To keep something in good condition.",
+      "example": "It's important to maintain a healthy diet.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c15",
+      "front": "Demonstrate",
+      "back": "To clearly show something.",
+      "example": "Let me demonstrate how this works.",
+      "level": "B2",
+      "category": "Everyday Actions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c16",
+      "front": "Anxious",
+      "back": "Feeling worried or nervous.",
+      "example": "He was anxious before the interview.",
+      "level": "B1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c17",
+      "front": "Thrilled",
+      "back": "Extremely pleased and excited.",
+      "example": "I was thrilled to hear the news.",
+      "level": "B2",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c18",
+      "front": "Frustrated",
+      "back": "Annoyed because of obstacles.",
+      "example": "She felt frustrated by the slow internet.",
+      "level": "B1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c19",
+      "front": "Overwhelmed",
+      "back": "Feeling there's too much to handle.",
+      "example": "She felt overwhelmed by the workload.",
+      "level": "B2",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c20",
+      "front": "Content",
+      "back": "Quietly satisfied.",
+      "example": "He's content with his simple life.",
+      "level": "B2",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c21",
+      "front": "Relieved",
+      "back": "Free from worry after a problem ends.",
+      "example": "She was relieved when the test was over.",
+      "level": "B1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c22",
+      "front": "Envious",
+      "back": "Wanting what someone else has.",
+      "example": "I'm envious of your travels.",
+      "level": "B2",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c23",
+      "front": "Nostalgic",
+      "back": "Sentimental longing for the past.",
+      "example": "Old songs make me nostalgic.",
+      "level": "C1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c24",
+      "front": "Grateful",
+      "back": "Feeling thankful.",
+      "example": "I'm so grateful for your help.",
+      "level": "B1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c25",
+      "front": "Indifferent",
+      "back": "Having no strong feelings either way.",
+      "example": "He was indifferent to the result.",
+      "level": "B2",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c26",
+      "front": "Reluctant",
+      "back": "Unwilling and hesitant.",
+      "example": "She was reluctant to leave home.",
+      "level": "B2",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c27",
+      "front": "Bewildered",
+      "back": "Completely confused.",
+      "example": "I was bewildered by the instructions.",
+      "level": "C1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c28",
+      "front": "Ecstatic",
+      "back": "Extremely happy.",
+      "example": "She was ecstatic about her promotion.",
+      "level": "C1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c29",
+      "front": "Resentful",
+      "back": "Bitter about unfair treatment.",
+      "example": "He felt resentful after being passed over.",
+      "level": "C1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c30",
+      "front": "Apprehensive",
+      "back": "Anxious about the future.",
+      "example": "She was apprehensive about moving abroad.",
+      "level": "C1",
+      "category": "Emotions",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c31",
+      "front": "Ambitious",
+      "back": "Strongly desiring success.",
+      "example": "She's ambitious and works late every night.",
+      "level": "B2",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c32",
+      "front": "Stubborn",
+      "back": "Refusing to change one's mind.",
+      "example": "He's stubborn — he won't admit he's wrong.",
+      "level": "B1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c33",
+      "front": "Generous",
+      "back": "Giving freely.",
+      "example": "She's generous with her time and money.",
+      "level": "B1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c34",
+      "front": "Arrogant",
+      "back": "Having an exaggerated sense of importance.",
+      "example": "His arrogant attitude annoys everyone.",
+      "level": "B2",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c35",
+      "front": "Modest",
+      "back": "Not boastful.",
+      "example": "Despite her success, she remained modest.",
+      "level": "B2",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c36",
+      "front": "Reliable",
+      "back": "Consistently dependable.",
+      "example": "He's reliable — he always keeps his word.",
+      "level": "B1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c37",
+      "front": "Gullible",
+      "back": "Easily tricked or persuaded.",
+      "example": "She's so gullible she believes everything.",
+      "level": "C1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c38",
+      "front": "Resourceful",
+      "back": "Clever at finding ways to do things.",
+      "example": "Travelers need to be resourceful.",
+      "level": "B2",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c39",
+      "front": "Compassionate",
+      "back": "Showing sympathy and concern.",
+      "example": "Nurses are usually very compassionate.",
+      "level": "B2",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c40",
+      "front": "Introverted",
+      "back": "Preferring quiet, solitary activity.",
+      "example": "He's introverted but a great listener.",
+      "level": "B2",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c41",
+      "front": "Outgoing",
+      "back": "Friendly and socially confident.",
+      "example": "She's outgoing and makes friends easily.",
+      "level": "B1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c42",
+      "front": "Diligent",
+      "back": "Showing care and effort.",
+      "example": "He's a diligent student who studies daily.",
+      "level": "B2",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c43",
+      "front": "Charismatic",
+      "back": "Charming and inspiring.",
+      "example": "The speaker was charismatic and witty.",
+      "level": "C1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c44",
+      "front": "Eccentric",
+      "back": "Unconventional in a striking way.",
+      "example": "Our neighbor is a friendly eccentric.",
+      "level": "C1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c45",
+      "front": "Pragmatic",
+      "back": "Practical and realistic.",
+      "example": "She takes a pragmatic approach to problems.",
+      "level": "C1",
+      "category": "Describing People",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c46",
+      "front": "Deadline",
+      "back": "The latest time something must be done.",
+      "example": "The deadline is Friday at 5 pm.",
+      "level": "B1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c47",
+      "front": "Promotion",
+      "back": "Advancement in a career.",
+      "example": "She got a promotion last month.",
+      "level": "B1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c48",
+      "front": "Resign",
+      "back": "To formally leave a job.",
+      "example": "He resigned after 20 years with the company.",
+      "level": "B2",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c49",
+      "front": "Collaborate",
+      "back": "To work jointly with others.",
+      "example": "Our teams collaborate on every project.",
+      "level": "B2",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c50",
+      "front": "Supervise",
+      "back": "To oversee work or workers.",
+      "example": "She supervises a team of ten.",
+      "level": "B2",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c51",
+      "front": "Proficiency",
+      "back": "A high degree of skill.",
+      "example": "Proficiency in English is required.",
+      "level": "B2",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c52",
+      "front": "Freelance",
+      "back": "Self-employed for various clients.",
+      "example": "I freelance as a graphic designer.",
+      "level": "B2",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c53",
+      "front": "Intern",
+      "back": "A trainee gaining work experience.",
+      "example": "She's an intern at a law firm.",
+      "level": "B1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c54",
+      "front": "Revenue",
+      "back": "Income from business activities.",
+      "example": "Annual revenue grew by 15%.",
+      "level": "B2",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c55",
+      "front": "Outsource",
+      "back": "To contract work to outside providers.",
+      "example": "We outsource customer support overseas.",
+      "level": "C1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c56",
+      "front": "Stakeholder",
+      "back": "A person with an interest in something.",
+      "example": "All stakeholders attended the meeting.",
+      "level": "C1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c57",
+      "front": "Onboarding",
+      "back": "The process of integrating new employees.",
+      "example": "Onboarding takes about two weeks.",
+      "level": "C1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c58",
+      "front": "Mentor",
+      "back": "An experienced advisor.",
+      "example": "She has been my mentor for years.",
+      "level": "B2",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c59",
+      "front": "Headhunter",
+      "back": "A recruiter who finds executives.",
+      "example": "A headhunter contacted me about a role.",
+      "level": "C1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c60",
+      "front": "Synergy",
+      "back": "Combined effect greater than the parts.",
+      "example": "The merger created powerful synergy.",
+      "level": "C1",
+      "category": "Work & Career",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c61",
+      "front": "Itinerary",
+      "back": "A planned route or journey.",
+      "example": "Our itinerary includes three cities.",
+      "level": "B2",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c62",
+      "front": "Destination",
+      "back": "The place to which you travel.",
+      "example": "Tokyo is a popular destination.",
+      "level": "B1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c63",
+      "front": "Accommodation",
+      "back": "A place to stay or live.",
+      "example": "We booked accommodation near the beach.",
+      "level": "B1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c64",
+      "front": "Customs",
+      "back": "Government office at borders.",
+      "example": "Customs took over an hour at the airport.",
+      "level": "B2",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c65",
+      "front": "Departure",
+      "back": "The act of leaving.",
+      "example": "Our departure is at 6 am.",
+      "level": "B1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c66",
+      "front": "Currency",
+      "back": "The money used in a country.",
+      "example": "What's the local currency?",
+      "level": "B1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c67",
+      "front": "Landmark",
+      "back": "A recognizable feature of a place.",
+      "example": "The Eiffel Tower is a famous landmark.",
+      "level": "B1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c68",
+      "front": "Souvenir",
+      "back": "An item kept as a reminder.",
+      "example": "I bought a souvenir from Rome.",
+      "level": "B1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c69",
+      "front": "Layover",
+      "back": "A stop between flights.",
+      "example": "We have a 3-hour layover in Frankfurt.",
+      "level": "B2",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c70",
+      "front": "Expedition",
+      "back": "A journey for a purpose.",
+      "example": "They led an expedition to Antarctica.",
+      "level": "C1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c71",
+      "front": "Excursion",
+      "back": "A short trip for pleasure.",
+      "example": "We went on a day excursion to the lake.",
+      "level": "B2",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c72",
+      "front": "Picturesque",
+      "back": "Visually charming.",
+      "example": "The village is genuinely picturesque.",
+      "level": "B2",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c73",
+      "front": "Bustling",
+      "back": "Full of energetic activity.",
+      "example": "The market was bustling with shoppers.",
+      "level": "C1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c74",
+      "front": "Off the beaten path",
+      "back": "Away from typical tourist areas.",
+      "example": "We explored places off the beaten path.",
+      "level": "C1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c75",
+      "front": "Wanderlust",
+      "back": "A strong desire to travel.",
+      "example": "She has serious wanderlust this year.",
+      "level": "C1",
+      "category": "Travel & Places",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c76",
+      "front": "Symptom",
+      "back": "A sign of illness.",
+      "example": "A fever is a common symptom of flu.",
+      "level": "B1",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c77",
+      "front": "Diagnosis",
+      "back": "Identification of an illness.",
+      "example": "The diagnosis was confirmed by tests.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c78",
+      "front": "Prescription",
+      "back": "A doctor's written order for medicine.",
+      "example": "Pick up your prescription at the pharmacy.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c79",
+      "front": "Chronic",
+      "back": "Persisting for a long time.",
+      "example": "He suffers from chronic back pain.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c80",
+      "front": "Contagious",
+      "back": "Easily spread to others.",
+      "example": "The flu is highly contagious.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c81",
+      "front": "Fatigue",
+      "back": "Extreme tiredness.",
+      "example": "Fatigue is a symptom of overwork.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c82",
+      "front": "Remedy",
+      "back": "A cure or treatment.",
+      "example": "Honey is a natural remedy for sore throats.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c83",
+      "front": "Immunity",
+      "back": "Resistance to infection.",
+      "example": "Vaccines build up immunity.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c84",
+      "front": "Allergy",
+      "back": "An adverse immune reaction.",
+      "example": "She has a peanut allergy.",
+      "level": "B1",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c85",
+      "front": "Wellness",
+      "back": "Overall good health.",
+      "example": "The company funds employee wellness programs.",
+      "level": "B2",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c86",
+      "front": "Recovery",
+      "back": "Returning to normal health.",
+      "example": "His recovery was faster than expected.",
+      "level": "B1",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c87",
+      "front": "Inflammation",
+      "back": "Redness and swelling from injury.",
+      "example": "Ice reduces inflammation quickly.",
+      "level": "C1",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c88",
+      "front": "Sedentary",
+      "back": "Involving little physical activity.",
+      "example": "A sedentary lifestyle harms your health.",
+      "level": "C1",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c89",
+      "front": "Mindfulness",
+      "back": "Focused awareness of the present.",
+      "example": "Mindfulness helps reduce stress.",
+      "level": "C1",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c90",
+      "front": "Holistic",
+      "back": "Treating the whole person.",
+      "example": "She prefers a holistic approach to health.",
+      "level": "C1",
+      "category": "Health & Body",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c91",
+      "front": "Algorithm",
+      "back": "A step-by-step procedure for calculation.",
+      "example": "Search engines use complex algorithms.",
+      "level": "B2",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c92",
+      "front": "Bandwidth",
+      "back": "The capacity of a network.",
+      "example": "Video calls require a lot of bandwidth.",
+      "level": "B2",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c93",
+      "front": "Encryption",
+      "back": "Encoding data for security.",
+      "example": "Strong encryption protects your messages.",
+      "level": "C1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c94",
+      "front": "Interface",
+      "back": "A point of interaction.",
+      "example": "The interface is clean and intuitive.",
+      "level": "B2",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c95",
+      "front": "Repository",
+      "back": "A central storage location.",
+      "example": "Push your code to the repository.",
+      "level": "C1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c96",
+      "front": "Debug",
+      "back": "To find and fix errors in code.",
+      "example": "We spent the morning debugging the API.",
+      "level": "B2",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c97",
+      "front": "Authenticate",
+      "back": "To verify identity.",
+      "example": "Authenticate with your fingerprint.",
+      "level": "C1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c98",
+      "front": "Deploy",
+      "back": "To release software to production.",
+      "example": "We deploy new features every Tuesday.",
+      "level": "C1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c99",
+      "front": "Cache",
+      "back": "Stored data for fast access.",
+      "example": "Try clearing your browser cache.",
+      "level": "B2",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c100",
+      "front": "Latency",
+      "back": "Delay in transmitting data.",
+      "example": "Gamers hate high latency.",
+      "level": "C1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c101",
+      "front": "Scalable",
+      "back": "Able to grow without breaking.",
+      "example": "The system is scalable to millions of users.",
+      "level": "C1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c102",
+      "front": "Backup",
+      "back": "A copy kept in case of data loss.",
+      "example": "Always keep a backup of important files.",
+      "level": "B1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c103",
+      "front": "Firewall",
+      "back": "Software protecting a network.",
+      "example": "The firewall blocked the attack.",
+      "level": "B2",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c104",
+      "front": "Bug",
+      "back": "An error in software.",
+      "example": "We found a bug in the login flow.",
+      "level": "B1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c105",
+      "front": "Cloud",
+      "back": "Internet-based storage and computing.",
+      "example": "All our data lives in the cloud.",
+      "level": "B1",
+      "category": "Technology",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c106",
+      "front": "Analyze",
+      "back": "To examine in detail.",
+      "example": "Analyze the data before drawing conclusions.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c107",
+      "front": "Concept",
+      "back": "An abstract idea.",
+      "example": "The concept is hard to grasp at first.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c108",
+      "front": "Evaluate",
+      "back": "To judge or assess.",
+      "example": "Evaluate each option carefully.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c109",
+      "front": "Significant",
+      "back": "Sufficiently great or important.",
+      "example": "There was a significant improvement.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c110",
+      "front": "Approach",
+      "back": "A way of dealing with something.",
+      "example": "We need a fresh approach.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c111",
+      "front": "Context",
+      "back": "The setting for an event or idea.",
+      "example": "Context is crucial when reading texts.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c112",
+      "front": "Estimate",
+      "back": "To roughly calculate.",
+      "example": "Experts estimate the cost at $5 million.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c113",
+      "front": "Interpret",
+      "back": "To explain the meaning of.",
+      "example": "How do you interpret this poem?",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c114",
+      "front": "Theory",
+      "back": "A system of ideas explaining something.",
+      "example": "Einstein's theory changed physics.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c115",
+      "front": "Variable",
+      "back": "A changing element.",
+      "example": "Weather is the main variable in the test.",
+      "level": "B2",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c116",
+      "front": "Hypothesis",
+      "back": "A proposed explanation.",
+      "example": "Our hypothesis was confirmed.",
+      "level": "C1",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c117",
+      "front": "Methodology",
+      "back": "A system of methods used.",
+      "example": "The study's methodology is rigorous.",
+      "level": "C1",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c118",
+      "front": "Empirical",
+      "back": "Based on observation.",
+      "example": "Empirical evidence supports the claim.",
+      "level": "C1",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c119",
+      "front": "Inference",
+      "back": "A conclusion drawn from evidence.",
+      "example": "Make an inference from the data.",
+      "level": "C1",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c120",
+      "front": "Paradigm",
+      "back": "A typical example or model.",
+      "example": "The paper proposed a new paradigm.",
+      "level": "C1",
+      "category": "Academic Words",
+      "section": "vocabulary"
+    },
+    {
+      "id": "c121",
+      "front": "Cost an arm and a leg",
+      "back": "To be very expensive.",
+      "example": "That handbag cost an arm and a leg.",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c122",
+      "front": "Cold shoulder",
+      "back": "To deliberately ignore someone.",
+      "example": "She gave him the cold shoulder all evening.",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c123",
+      "front": "Keep an eye on",
+      "back": "To watch carefully.",
+      "example": "Could you keep an eye on the kids?",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c124",
+      "front": "Play it by ear",
+      "back": "To improvise as you go.",
+      "example": "Let's just play it by ear and see what happens.",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c125",
+      "front": "Break a leg",
+      "back": "Good luck (especially in performance).",
+      "example": "Break a leg in your audition tonight!",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c126",
+      "front": "Pull someone's leg",
+      "back": "To joke or tease.",
+      "example": "Are you pulling my leg?",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c127",
+      "front": "Get cold feet",
+      "back": "To suddenly feel afraid.",
+      "example": "He got cold feet before the wedding.",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c128",
+      "front": "Off the top of my head",
+      "back": "Without preparation.",
+      "example": "Off the top of my head, I'd say twenty.",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c129",
+      "front": "Cross your fingers",
+      "back": "To hope for good luck.",
+      "example": "Cross your fingers — results come tomorrow.",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c130",
+      "front": "Lend a hand",
+      "back": "To help.",
+      "example": "Could you lend a hand with these boxes?",
+      "level": "B1-B2",
+      "category": "Body Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c131",
+      "front": "Let the cat out of the bag",
+      "back": "To reveal a secret.",
+      "example": "He let the cat out of the bag about the surprise.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c132",
+      "front": "Raining cats and dogs",
+      "back": "Raining very heavily.",
+      "example": "It's raining cats and dogs out there.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c133",
+      "front": "Elephant in the room",
+      "back": "An obvious problem nobody mentions.",
+      "example": "We need to discuss the elephant in the room.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c134",
+      "front": "Hold your horses",
+      "back": "Wait, slow down.",
+      "example": "Hold your horses — let me check first.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c135",
+      "front": "Wolf in sheep's clothing",
+      "back": "A dangerous person who looks harmless.",
+      "example": "Don't trust him — he's a wolf in sheep's clothing.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c136",
+      "front": "The early bird catches the worm",
+      "back": "Those who act early succeed.",
+      "example": "Be the early bird — catches the worm.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c137",
+      "front": "Kill two birds with one stone",
+      "back": "Solve two problems with one action.",
+      "example": "I can kill two birds with one stone today.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c138",
+      "front": "When pigs fly",
+      "back": "Something that will never happen.",
+      "example": "He'll apologize when pigs fly.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c139",
+      "front": "Take the lion's share",
+      "back": "To take the largest portion.",
+      "example": "She took the lion's share of the credit.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c140",
+      "front": "Black sheep",
+      "back": "An odd or disreputable family member.",
+      "example": "He's the black sheep of the family.",
+      "level": "B1-B2",
+      "category": "Animal Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c141",
+      "front": "Piece of cake",
+      "back": "Something very easy.",
+      "example": "The exam was a piece of cake.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c142",
+      "front": "Spill the beans",
+      "back": "To reveal a secret.",
+      "example": "Don't spill the beans about the party.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c143",
+      "front": "Egg on your face",
+      "back": "To be embarrassed.",
+      "example": "He had egg on his face after the mistake.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c144",
+      "front": "Butter someone up",
+      "back": "To flatter to gain favor.",
+      "example": "He's buttering up the boss for a raise.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c145",
+      "front": "In a nutshell",
+      "back": "In summary.",
+      "example": "In a nutshell, we need more time.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c146",
+      "front": "Bring home the bacon",
+      "back": "To earn money for the family.",
+      "example": "She brings home the bacon now.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c147",
+      "front": "The icing on the cake",
+      "back": "An extra benefit.",
+      "example": "The trip was great; the upgrade was the icing on the cake.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c148",
+      "front": "A hot potato",
+      "back": "A controversial topic.",
+      "example": "Tax reform is a political hot potato.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c149",
+      "front": "Cool as a cucumber",
+      "back": "Very calm.",
+      "example": "She stayed cool as a cucumber in the crisis.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c150",
+      "front": "Cup of tea",
+      "back": "Something one likes.",
+      "example": "Jazz isn't really my cup of tea.",
+      "level": "B1-B2",
+      "category": "Food Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c151",
+      "front": "Once in a blue moon",
+      "back": "Very rarely.",
+      "example": "We see each other once in a blue moon.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c152",
+      "front": "Caught red-handed",
+      "back": "Caught while doing wrong.",
+      "example": "The thief was caught red-handed.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c153",
+      "front": "Green with envy",
+      "back": "Very jealous.",
+      "example": "He was green with envy at her new car.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c154",
+      "front": "White lie",
+      "back": "A small, harmless lie.",
+      "example": "She told a white lie to avoid hurting feelings.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c155",
+      "front": "Golden opportunity",
+      "back": "A perfect chance.",
+      "example": "This job is a golden opportunity.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c156",
+      "front": "Tickled pink",
+      "back": "Extremely pleased.",
+      "example": "She was tickled pink by the gift.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c157",
+      "front": "Out of the blue",
+      "back": "Unexpectedly.",
+      "example": "He called me out of the blue last night.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c158",
+      "front": "Black and white",
+      "back": "Clearly defined.",
+      "example": "It's not always black and white.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c159",
+      "front": "Red tape",
+      "back": "Excessive bureaucracy.",
+      "example": "There's so much red tape involved.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c160",
+      "front": "See red",
+      "back": "To become very angry.",
+      "example": "I saw red when I heard the news.",
+      "level": "B1-B2",
+      "category": "Color Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c161",
+      "front": "Break the bank",
+      "back": "To cost too much money.",
+      "example": "A nice dinner won't break the bank.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c162",
+      "front": "Foot the bill",
+      "back": "To pay for something.",
+      "example": "Her parents footed the bill for the wedding.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c163",
+      "front": "Cut corners",
+      "back": "To do something cheaply or quickly.",
+      "example": "Don't cut corners on safety.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c164",
+      "front": "Ballpark figure",
+      "back": "A rough estimate.",
+      "example": "Give me a ballpark figure for the cost.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c165",
+      "front": "Go the extra mile",
+      "back": "To make a special effort.",
+      "example": "She always goes the extra mile for clients.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c166",
+      "front": "A rip-off",
+      "back": "Something overpriced or dishonest.",
+      "example": "$50 for that shirt is a rip-off.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c167",
+      "front": "Pay through the nose",
+      "back": "To pay much more than expected.",
+      "example": "We paid through the nose for the tickets.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c168",
+      "front": "Tighten your belt",
+      "back": "To spend less money.",
+      "example": "We need to tighten our belts this year.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c169",
+      "front": "Bring to the table",
+      "back": "To offer something useful.",
+      "example": "What does she bring to the table?",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c170",
+      "front": "Think outside the box",
+      "back": "To think creatively.",
+      "example": "We need to think outside the box here.",
+      "level": "B1-B2",
+      "category": "Money & Business",
+      "section": "idioms"
+    },
+    {
+      "id": "c171",
+      "front": "In the nick of time",
+      "back": "Just before it was too late.",
+      "example": "The doctor arrived in the nick of time.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c172",
+      "front": "Kill time",
+      "back": "To pass time waiting.",
+      "example": "I read a book to kill time at the airport.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c173",
+      "front": "Around the clock",
+      "back": "All day and all night.",
+      "example": "They worked around the clock to finish.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c174",
+      "front": "Time flies",
+      "back": "Time passes quickly.",
+      "example": "Time flies when you're having fun.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c175",
+      "front": "Behind the times",
+      "back": "Old-fashioned.",
+      "example": "Their software is behind the times.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c176",
+      "front": "In the long run",
+      "back": "Eventually, over time.",
+      "example": "It pays off in the long run.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c177",
+      "front": "Better late than never",
+      "back": "Late is better than not at all.",
+      "example": "He apologized — better late than never.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c178",
+      "front": "Beat the clock",
+      "back": "To finish before time runs out.",
+      "example": "We beat the clock and submitted on time.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c179",
+      "front": "Call it a day",
+      "back": "To stop working for now.",
+      "example": "Let's call it a day and continue tomorrow.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c180",
+      "front": "A blast from the past",
+      "back": "A reminder of earlier times.",
+      "example": "That song is a real blast from the past.",
+      "level": "B1-B2",
+      "category": "Time Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c181",
+      "front": "See eye to eye",
+      "back": "To agree.",
+      "example": "We don't always see eye to eye on politics.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c182",
+      "front": "Get along",
+      "back": "To have a good relationship.",
+      "example": "Do you get along with your siblings?",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c183",
+      "front": "Fall out with",
+      "back": "To quarrel.",
+      "example": "She fell out with her best friend last year.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c184",
+      "front": "Hit it off",
+      "back": "To get on well at first meeting.",
+      "example": "We hit it off immediately.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c185",
+      "front": "On the same page",
+      "back": "In agreement and understanding.",
+      "example": "Let's make sure we're on the same page.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c186",
+      "front": "Birds of a feather",
+      "back": "People with similar character.",
+      "example": "They're birds of a feather — both runners.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c187",
+      "front": "Have a soft spot for",
+      "back": "To be especially fond of.",
+      "example": "I have a soft spot for old films.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c188",
+      "front": "Bury the hatchet",
+      "back": "To make peace.",
+      "example": "It's time to bury the hatchet.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c189",
+      "front": "Pull strings",
+      "back": "To use influence privately.",
+      "example": "He pulled strings to get her the interview.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c190",
+      "front": "Through thick and thin",
+      "back": "Through good and bad times.",
+      "example": "She stood by me through thick and thin.",
+      "level": "B1-B2",
+      "category": "Relationship Idioms",
+      "section": "idioms"
+    },
+    {
+      "id": "c191",
+      "front": "Break the ice",
+      "back": "To start a conversation.",
+      "example": "Tell a joke to break the ice.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c192",
+      "front": "Beat around the bush",
+      "back": "To avoid the main point.",
+      "example": "Stop beating around the bush — what happened?",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c193",
+      "front": "Bite the bullet",
+      "back": "To accept something difficult.",
+      "example": "I bit the bullet and got the surgery.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c194",
+      "front": "Blessing in disguise",
+      "back": "Good thing that seemed bad.",
+      "example": "Losing that job was a blessing in disguise.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c195",
+      "front": "Burn the midnight oil",
+      "back": "To work late into the night.",
+      "example": "I burned the midnight oil studying.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c196",
+      "front": "Hit the nail on the head",
+      "back": "To describe exactly.",
+      "example": "You hit the nail on the head.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c197",
+      "front": "Cut to the chase",
+      "back": "To get to the point.",
+      "example": "Let me cut to the chase: we need money.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c198",
+      "front": "Speak of the devil",
+      "back": "Said when someone arrives just as you mention them.",
+      "example": "Speak of the devil — there she is!",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c199",
+      "front": "Under the weather",
+      "back": "Slightly ill.",
+      "example": "I'm feeling a bit under the weather today.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c200",
+      "front": "The ball is in your court",
+      "back": "It's your turn to decide.",
+      "example": "I made my offer; the ball is in your court.",
+      "level": "B1-B2",
+      "category": "General Common",
+      "section": "idioms"
+    },
+    {
+      "id": "c201",
+      "front": "Did you know? #1",
+      "back": "'Set' has the most definitions of any English word — over 430 in the OED.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c202",
+      "front": "Did you know? #2",
+      "back": "'The quick brown fox jumps over a lazy dog' is a pangram — it uses every letter.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c203",
+      "front": "Did you know? #3",
+      "back": "English has borrowed words from over 350 languages.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c204",
+      "front": "Did you know? #4",
+      "back": "'I am' is the shortest grammatically complete sentence in English.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c205",
+      "front": "Did you know? #5",
+      "back": "The dot over the lowercase 'i' and 'j' is called a 'tittle'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c206",
+      "front": "Did you know? #6",
+      "back": "'Dreamt' is the only common English word that ends in 'mt'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c207",
+      "front": "Did you know? #7",
+      "back": "A word that reads the same backward is a palindrome — racecar, level, madam.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c208",
+      "front": "Did you know? #8",
+      "back": "The letter 'E' appears in roughly 11% of all English words.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c209",
+      "front": "Did you know? #9",
+      "back": "Pneumonoultramicroscopicsilicovolcanoconiosis (45 letters) is the longest in major dictionaries.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c210",
+      "front": "Did you know? #10",
+      "back": "'Goodbye' is a contraction of 'God be with ye'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c211",
+      "front": "Did you know? #11",
+      "back": "English is the official language of the skies — pilots use English worldwide.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c212",
+      "front": "Did you know? #12",
+      "back": "'Literally' is now also defined as 'figuratively' in many modern dictionaries.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c213",
+      "front": "Did you know? #13",
+      "back": "The oldest English word still in use is the pronoun 'I'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c214",
+      "front": "Did you know? #14",
+      "back": "There are more English learners in China than English speakers in the United States.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c215",
+      "front": "Did you know? #15",
+      "back": "'Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo' is grammatically correct.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c216",
+      "front": "Did you know? #16",
+      "back": "A contranym is a word that is its own opposite — e.g. 'sanction', 'dust', 'cleave'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c217",
+      "front": "Did you know? #17",
+      "back": "Shakespeare invented over 1,700 words including 'lonely', 'generous', and 'assassination'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c218",
+      "front": "Did you know? #18",
+      "back": "The plural of 'octopus' can be 'octopuses', 'octopi', or 'octopodes'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c219",
+      "front": "Did you know? #19",
+      "back": "'Rhythm' is the longest common English word with no a, e, i, o, or u.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c220",
+      "front": "Did you know? #20",
+      "back": "English added approximately 1,000 new words in 2023 alone.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c221",
+      "front": "Did you know? #21",
+      "back": "The word 'alphabet' comes from the first two Greek letters: alpha and beta.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c222",
+      "front": "Did you know? #22",
+      "back": "There is no word in English that rhymes with 'orange', 'silver', or 'purple'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c223",
+      "front": "Did you know? #23",
+      "back": "'Strengths' is the longest word in English with only one vowel.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c224",
+      "front": "Did you know? #24",
+      "back": "'Stewardesses' is the longest word typed using only the left hand on a keyboard.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c225",
+      "front": "Did you know? #25",
+      "back": "The most common English word is 'the' — about 5% of any text.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c226",
+      "front": "Did you know? #26",
+      "back": "There are about 171,476 words in current use in the Oxford English Dictionary.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c227",
+      "front": "Did you know? #27",
+      "back": "'Bookkeeper' has three consecutive double letters: oo, kk, ee.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c228",
+      "front": "Did you know? #28",
+      "back": "English speakers use roughly 5,000 words in everyday speech, but a college-educated speaker knows 25,000+.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c229",
+      "front": "Did you know? #29",
+      "back": "The longest one-syllable English words are 'screeched' and 'strengths' (9 letters).",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c230",
+      "front": "Did you know? #30",
+      "back": "'Almost' is the longest English word with all letters in alphabetical order.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c231",
+      "front": "Did you know? #31",
+      "back": "'Spoonfed' is the longest English word with all letters in reverse alphabetical order.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c232",
+      "front": "Did you know? #32",
+      "back": "The dot on a question mark is called the 'period' or 'point'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c233",
+      "front": "Did you know? #33",
+      "back": "Q is the only letter in English that doesn't appear in any U.S. state name.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c234",
+      "front": "Did you know? #34",
+      "back": "'Underground' and 'underfund' are the only words that begin and end in 'und'.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c235",
+      "front": "Did you know? #35",
+      "back": "The original meaning of 'awful' was 'inspiring wonder' — full of awe.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c236",
+      "front": "Did you know? #36",
+      "back": "'Nice' once meant 'foolish' or 'silly' in Middle English.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c237",
+      "front": "Did you know? #37",
+      "back": "About 80% of all the world's information is stored in English.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c238",
+      "front": "Did you know? #38",
+      "back": "English is the third most-spoken native language, after Mandarin and Spanish.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c239",
+      "front": "Did you know? #39",
+      "back": "Old English looked completely different — 'Hwaet!' (Listen!) opens Beowulf.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c240",
+      "front": "Did you know? #40",
+      "back": "There are at least 1.5 billion English speakers worldwide — only 360 million as a first language.",
+      "level": "All",
+      "category": "Daily Facts",
+      "section": "facts"
+    },
+    {
+      "id": "c241",
+      "front": "Bring up",
+      "back": "To mention; to raise a child.",
+      "example": "She brought up an important point.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c242",
+      "front": "Call off",
+      "back": "To cancel.",
+      "example": "They called off the meeting.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c243",
+      "front": "Come across",
+      "back": "To find by chance.",
+      "example": "I came across an old photo of us.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c244",
+      "front": "Figure out",
+      "back": "To understand or solve.",
+      "example": "Can you figure out this puzzle?",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c245",
+      "front": "Give up",
+      "back": "To quit; to stop trying.",
+      "example": "Don't give up on your dreams.",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c246",
+      "front": "Look forward to",
+      "back": "To anticipate with pleasure.",
+      "example": "I look forward to hearing from you.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c247",
+      "front": "Put off",
+      "back": "To postpone.",
+      "example": "He put off the decision until Monday.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c248",
+      "front": "Run out of",
+      "back": "To exhaust supply.",
+      "example": "We've run out of milk.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c249",
+      "front": "Turn down",
+      "back": "To reject; to lower volume.",
+      "example": "She turned down the offer.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c250",
+      "front": "Get along with",
+      "back": "To have a good relationship.",
+      "example": "Do you get along with your neighbors?",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c251",
+      "front": "Take after",
+      "back": "To resemble a relative.",
+      "example": "She takes after her mother.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c252",
+      "front": "Look up",
+      "back": "To search for information.",
+      "example": "Look it up in the dictionary.",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c253",
+      "front": "Look up to",
+      "back": "To respect and admire.",
+      "example": "I really look up to my grandfather.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c254",
+      "front": "Look down on",
+      "back": "To consider inferior.",
+      "example": "Don't look down on people.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c255",
+      "front": "Break down",
+      "back": "To stop working; to lose control emotionally.",
+      "example": "My car broke down on the highway.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c256",
+      "front": "Break up",
+      "back": "To end a relationship; to disperse.",
+      "example": "They broke up last summer.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c257",
+      "front": "Make up",
+      "back": "To invent; to reconcile.",
+      "example": "He made up a wild excuse.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c258",
+      "front": "Set up",
+      "back": "To arrange or establish.",
+      "example": "We set up a meeting for Friday.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c259",
+      "front": "Find out",
+      "back": "To discover.",
+      "example": "I found out the truth yesterday.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c260",
+      "front": "Get over",
+      "back": "To recover from.",
+      "example": "She finally got over her cold.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c261",
+      "front": "Carry on",
+      "back": "To continue.",
+      "example": "Please carry on with your work.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c262",
+      "front": "Catch up",
+      "back": "To reach the same level.",
+      "example": "I need to catch up on the news.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c263",
+      "front": "Drop off",
+      "back": "To deliver; to fall asleep.",
+      "example": "I'll drop the kids off at school.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c264",
+      "front": "Pick up",
+      "back": "To collect; to learn.",
+      "example": "I'll pick you up at 8.",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c265",
+      "front": "Show up",
+      "back": "To arrive.",
+      "example": "He didn't show up to the party.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c266",
+      "front": "Take off",
+      "back": "To leave the ground; to remove.",
+      "example": "The plane takes off at noon.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c267",
+      "front": "Turn up",
+      "back": "To appear unexpectedly; to increase.",
+      "example": "She turned up at the door.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c268",
+      "front": "Come up with",
+      "back": "To produce an idea.",
+      "example": "She came up with a clever solution.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c269",
+      "front": "Put up with",
+      "back": "To tolerate.",
+      "example": "I won't put up with that behavior.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c270",
+      "front": "Run into",
+      "back": "To meet by chance.",
+      "example": "I ran into Sarah at the store.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c271",
+      "front": "Sort out",
+      "back": "To organize; to resolve.",
+      "example": "Let's sort out this mess.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c272",
+      "front": "Work out",
+      "back": "To exercise; to solve.",
+      "example": "I work out three times a week.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c273",
+      "front": "Hand in",
+      "back": "To submit.",
+      "example": "Hand in your homework by Friday.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c274",
+      "front": "Hand out",
+      "back": "To distribute.",
+      "example": "The teacher handed out the tests.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c275",
+      "front": "Try on",
+      "back": "To wear briefly to test fit.",
+      "example": "Can I try on this jacket?",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c276",
+      "front": "Try out",
+      "back": "To test.",
+      "example": "I want to try out the new app.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c277",
+      "front": "Cheer up",
+      "back": "To become happier.",
+      "example": "Cheer up — things will get better.",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c278",
+      "front": "Calm down",
+      "back": "To become less excited.",
+      "example": "Please calm down and explain.",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c279",
+      "front": "Look after",
+      "back": "To take care of.",
+      "example": "Can you look after my dog?",
+      "level": "B1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c280",
+      "front": "Pass away",
+      "back": "To die (polite).",
+      "example": "Her grandfather passed away last year.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c281",
+      "front": "Hold on",
+      "back": "To wait.",
+      "example": "Hold on a moment, please.",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c282",
+      "front": "Get up",
+      "back": "To rise from bed.",
+      "example": "I get up at 6 every morning.",
+      "level": "A1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c283",
+      "front": "Sit down",
+      "back": "To take a seat.",
+      "example": "Please sit down and relax.",
+      "level": "A1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c284",
+      "front": "Wake up",
+      "back": "To stop sleeping.",
+      "example": "I woke up at sunrise today.",
+      "level": "A1",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c285",
+      "front": "Go on",
+      "back": "To continue; to happen.",
+      "example": "What's going on here?",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c286",
+      "front": "Go through",
+      "back": "To experience; to examine.",
+      "example": "He's going through a hard time.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c287",
+      "front": "Get back",
+      "back": "To return.",
+      "example": "When will you get back?",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c288",
+      "front": "Get into",
+      "back": "To become interested in.",
+      "example": "She's gotten into yoga lately.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c289",
+      "front": "Knock out",
+      "back": "To defeat; to make unconscious.",
+      "example": "The boxer knocked him out in round three.",
+      "level": "B2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c290",
+      "front": "Watch out",
+      "back": "To be careful.",
+      "example": "Watch out for that car!",
+      "level": "A2",
+      "category": "Phrasal Verbs",
+      "section": "phrasal-verbs"
+    },
+    {
+      "id": "c291",
+      "front": "affect / effect",
+      "back": "Affect = verb (to influence). Effect = noun (the result).",
+      "example": "Sleep affects your mood. The effect was clear.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c292",
+      "front": "then / than",
+      "back": "Then = at that time. Than = used for comparison.",
+      "example": "First we ate, then we left. She's taller than me.",
+      "level": "A2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c293",
+      "front": "its / it's",
+      "back": "Its = possessive. It's = it is / it has.",
+      "example": "The dog wagged its tail. It's raining outside.",
+      "level": "B1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c294",
+      "front": "their / there / they're",
+      "back": "Their = possessive. There = place. They're = they are.",
+      "example": "Their car is over there. They're late.",
+      "level": "A2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c295",
+      "front": "loose / lose",
+      "back": "Loose = not tight. Lose = to fail to keep.",
+      "example": "My belt is loose. Don't lose your keys.",
+      "level": "B1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c296",
+      "front": "advice / advise",
+      "back": "Advice = noun. Advise = verb.",
+      "example": "She gave me advice. I advise you to wait.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c297",
+      "front": "compliment / complement",
+      "back": "Compliment = praise. Complement = to complete.",
+      "example": "She paid me a compliment. The wine complements the meal.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c298",
+      "front": "principal / principle",
+      "back": "Principal = head of school / main. Principle = a rule or belief.",
+      "example": "The principal spoke. He's a man of principle.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c299",
+      "front": "stationary / stationery",
+      "back": "Stationary = not moving. Stationery = writing supplies.",
+      "example": "The car was stationary. I bought new stationery.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c300",
+      "front": "borrow / lend",
+      "back": "Borrow = take temporarily. Lend = give temporarily.",
+      "example": "Can I borrow your pen? I'll lend you mine.",
+      "level": "A2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c301",
+      "front": "fewer / less",
+      "back": "Fewer = countable nouns. Less = uncountable.",
+      "example": "Fewer cars, less traffic.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c302",
+      "front": "bring / take",
+      "back": "Bring = move toward speaker. Take = move away.",
+      "example": "Bring it here. Take it home.",
+      "level": "A2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c303",
+      "front": "accept / except",
+      "back": "Accept = to receive. Except = excluding.",
+      "example": "I accept your apology. Everyone came except John.",
+      "level": "B1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c304",
+      "front": "weather / whether",
+      "back": "Weather = climate. Whether = if (choice).",
+      "example": "The weather is nice. I don't know whether to go.",
+      "level": "B1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c305",
+      "front": "who's / whose",
+      "back": "Who's = who is / who has. Whose = possessive.",
+      "example": "Who's there? Whose book is this?",
+      "level": "B1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c306",
+      "front": "your / you're",
+      "back": "Your = possessive. You're = you are.",
+      "example": "Is this your bag? You're early.",
+      "level": "A2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c307",
+      "front": "lay / lie",
+      "back": "Lay needs an object. Lie does not.",
+      "example": "Lay the book down. Lie down on the couch.",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c308",
+      "front": "since / for",
+      "back": "Since = a starting point in time. For = a duration.",
+      "example": "I've worked here since 2020. I've worked here for 5 years.",
+      "level": "B1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c309",
+      "front": "much / many",
+      "back": "Much = uncountable. Many = countable.",
+      "example": "How much water? How many bottles?",
+      "level": "A2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c310",
+      "front": "good / well",
+      "back": "Good = adjective. Well = adverb.",
+      "example": "She's a good singer. She sings well.",
+      "level": "B1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c311",
+      "front": "a lot / alot",
+      "back": "'A lot' is two words. 'Alot' is not a word.",
+      "example": "I love it a lot. (NOT 'alot')",
+      "level": "A2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c312",
+      "front": "everyday / every day",
+      "back": "Everyday = adjective (ordinary). Every day = each day.",
+      "example": "These are everyday items. I run every day.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c313",
+      "front": "personal / personnel",
+      "back": "Personal = private. Personnel = employees.",
+      "example": "It's a personal matter. Personnel will respond.",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c314",
+      "front": "assure / ensure / insure",
+      "back": "Assure = tell confidently. Ensure = make certain. Insure = protect with insurance.",
+      "example": "I assure you. Ensure the door is locked. Insure your car.",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c315",
+      "front": "e.g. / i.e.",
+      "back": "e.g. = for example. i.e. = that is / in other words.",
+      "example": "Citrus fruits, e.g., oranges. He arrived early, i.e., before nine.",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c316",
+      "front": "practice / practise",
+      "back": "US: 'practice' for both. UK: practice = noun, practise = verb.",
+      "example": "I need more practice. (US) / I practise daily. (UK)",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c317",
+      "front": "historic / historical",
+      "back": "Historic = important in history. Historical = related to history.",
+      "example": "A historic moment. Historical novels are popular.",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c318",
+      "front": "economic / economical",
+      "back": "Economic = related to economy. Economical = not wasteful.",
+      "example": "Economic growth is up. A small car is economical.",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c319",
+      "front": "sensitive / sensible",
+      "back": "Sensitive = easily affected. Sensible = practical.",
+      "example": "She's sensitive to criticism. He's a sensible person.",
+      "level": "B2",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    },
+    {
+      "id": "c320",
+      "front": "lay / laid / lain (vs. lie / lay / lain)",
+      "back": "lay-laid-laid = put down. lie-lay-lain = recline.",
+      "example": "Yesterday I laid the book down. Yesterday I lay on the bed.",
+      "level": "C1",
+      "category": "Confusing Pairs",
+      "section": "confusing-words"
+    }
+  ],
+  "types": [
+    {
+      "name": "Vocabulary",
+      "slug": "vocabulary",
+      "count": "120+",
+      "color": "bg-blue-50 text-blue-700 border-blue-200",
+      "desc": "Word clusters by theme — everyday actions, emotions, work, travel, and more."
+    },
+    {
+      "name": "Idioms & Phrases",
+      "slug": "idioms",
+      "count": "80+",
+      "color": "bg-violet-50 text-violet-700 border-violet-200",
+      "desc": "Common idioms grouped by theme — body, animals, food, color, time."
+    },
+    {
+      "name": "Daily Facts",
+      "slug": "facts",
+      "count": "40+",
+      "color": "bg-amber-50 text-amber-700 border-amber-200",
+      "desc": "Did-you-know facts about English words, history, and quirks."
+    },
+    {
+      "name": "Phrasal Verbs",
+      "slug": "phrasal-verbs",
+      "count": "50+",
+      "color": "bg-emerald-50 text-emerald-700 border-emerald-200",
+      "desc": "High-frequency phrasal verbs with meanings and natural example sentences."
+    },
+    {
+      "name": "Confusing Word Pairs",
+      "slug": "confusing-words",
+      "count": "30+",
+      "color": "bg-rose-50 text-rose-700 border-rose-200",
+      "desc": "Words that learners commonly mix up — explained side-by-side."
+    }
+  ]
+}

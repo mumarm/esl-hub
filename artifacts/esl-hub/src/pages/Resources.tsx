@@ -1,4 +1,5 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { ExternalLink, Search, ImageIcon } from "lucide-react";
 import { PageShell } from "../components/layout/PageShell";
 import { RESOURCES, CATEGORIES, LEVELS, TYPES } from "../data/resources";
@@ -30,13 +31,24 @@ function Pill({
 }
 
 export default function Resources() {
+  const location = useLocation();
   const [search, setSearch] = useState("");
   const [activeCategory, setActiveCategory] = useState("All");
   const [activeLevel, setActiveLevel] = useState("All levels");
   const [activeType, setActiveType] = useState("All types");
 
+  useEffect(() => {
+    const params = new URLSearchParams(location.search);
+    const q = params.get("q");
+    if (q) setSearch(q);
+  }, [location.search]);
+
+  const q = search.trim().toLowerCase();
   const filteredResources = RESOURCES.filter(r => {
-    if (search && !r.title.toLowerCase().includes(search.toLowerCase()) && !r.desc.toLowerCase().includes(search.toLowerCase())) return false;
+    if (q) {
+      const haystack = `${r.title} ${r.provider} ${r.desc} ${r.cat} ${r.type}`.toLowerCase();
+      if (!haystack.includes(q)) return false;
+    }
     if (activeCategory !== "All" && r.cat !== activeCategory) return false;
     if (activeLevel !== "All levels" && !r.levels.includes(activeLevel) && !r.levels.includes("All levels")) return false;
     if (activeType !== "All types" && r.type !== activeType) return false;
