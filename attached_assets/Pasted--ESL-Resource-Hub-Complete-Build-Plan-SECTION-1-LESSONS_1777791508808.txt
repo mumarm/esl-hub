@@ -1,0 +1,595 @@
+
+
+# 📘 ESL Resource Hub — Complete Build Plan
+
+---
+
+## SECTION 1: LESSONS (Micro-Lessons)
+
+Each lesson follows one template: **Objective → Explanation → Visual Examples → 3 Practice Exercises → Related Resources**
+
+---
+
+### Module A: Parts of Speech (8 lessons)
+
+| # | Lesson Title | Key Content |
+|---|---|---|
+| 1 | Nouns: People, Places, Things & Ideas | Common, proper, abstract, collective, countable/uncountable |
+| 2 | Pronouns: Replacing Nouns | Personal, possessive, reflexive, relative, demonstrative |
+| 3 | Verbs: The Action & State Words | Action vs. linking vs. helping, transitive/intransitive |
+| 4 | Adjectives: Describing Nouns | Order of adjectives, comparative/superlative |
+| 5 | Adverbs: How, When, Where, How Much | Types, placement rules, adverb vs. adjective confusion |
+| 6 | Prepositions: Showing Relationships | Time (in/on/at), place, direction, common errors |
+| 7 | Conjunctions: Connecting Ideas | Coordinating (FANBOYS), subordinating, correlative |
+| 8 | Interjections & Determiners | Articles (a/an/the), demonstratives, quantifiers, interjections |
+
+---
+
+### Module B: Tenses (13 lessons)
+
+| # | Lesson Title | Formula + Signal Words |
+|---|---|---|
+| 9 | Simple Present | S + V1(s/es) — habits, facts, routines |
+| 10 | Present Continuous | S + am/is/are + V-ing — right now, temporary |
+| 11 | Present Perfect | S + has/have + V3 — experience, unfinished time |
+| 12 | Present Perfect Continuous | S + has/have + been + V-ing — duration until now |
+| 13 | Simple Past | S + V2 — completed past actions |
+| 14 | Past Continuous | S + was/were + V-ing — interrupted/background action |
+| 15 | Past Perfect | S + had + V3 — before another past action |
+| 16 | Past Perfect Continuous | S + had + been + V-ing — duration before past event |
+| 17 | Simple Future (will / going to) | Predictions, plans, promises, spontaneous decisions |
+| 18 | Future Continuous | S + will be + V-ing — action in progress at future time |
+| 19 | Future Perfect | S + will have + V3 — completed before future point |
+| 20 | Future Perfect Continuous | S + will have been + V-ing — duration before future point |
+| 21 | Tense Overview & Timeline | Master visual timeline, choosing the right tense, mixed exercises |
+
+---
+
+### Module C: Voice (2 lessons)
+
+| # | Lesson Title | Key Content |
+|---|---|---|
+| 22 | Active Voice | Subject does the action, why active is preferred |
+| 23 | Passive Voice | S + be + V3, when to use, converting active↔passive across all tenses |
+
+---
+
+### Module D: Narration / Reported Speech (3 lessons)
+
+| # | Lesson Title | Key Content |
+|---|---|---|
+| 24 | Direct vs. Indirect Speech — Statements | Tense backshift rules, pronoun/time changes |
+| 25 | Reported Questions | Yes/No questions (if/whether), Wh-questions, word order |
+| 26 | Reported Commands, Requests & Exclamations | told/asked/ordered + to-infinitive, exclamatory conversion |
+
+---
+
+### Module E: Conditionals (4 lessons)
+
+| # | Lesson Title | Structure |
+|---|---|---|
+| 27 | Zero Conditional | If + present, present — facts/general truths |
+| 28 | First Conditional | If + present, will + V1 — real/possible future |
+| 29 | Second Conditional | If + past, would + V1 — unreal/hypothetical present |
+| 30 | Third Conditional & Mixed | If + past perfect, would have + V3 — unreal past; mixed conditionals |
+
+---
+
+### Module F: Essential Grammar Topics (6 lessons)
+
+| # | Lesson Title | Key Content |
+|---|---|---|
+| 31 | Subject-Verb Agreement | Tricky cases: collective nouns, either/or, there is/are |
+| 32 | Articles (a, an, the) Deep Dive | Rules, zero article, common mistakes by ESL learners |
+| 33 | Modal Verbs | Can, could, may, might, must, shall, should, will, would — meaning + usage |
+| 34 | Gerunds vs. Infinitives | Verb + gerund, verb + infinitive, meaning changes (stop, remember, try) |
+| 35 | Relative Clauses | Defining vs. non-defining, who/which/that/whose/where |
+| 36 | Common ESL Errors & Confusing Words | affect/effect, its/it's, much/many, since/for, borrow/lend, etc. |
+
+---
+
+**TOTAL LESSONS: 36**
+
+---
+
+## SECTION 2: RESOURCES (Curated External Collection)
+
+Grid layout, each card: **Name · Thumbnail · Category Tag · Level Tag · Type Tag · Short Description · Link**
+
+---
+
+### Categories & Entries
+
+#### 📖 Dictionaries & Thesauruses (12)
+
+| Resource | URL | Description |
+|---|---|---|
+| Cambridge Dictionary | dictionary.cambridge.org | Definitions, pronunciation, grammar, levels indicated |
+| Oxford Learner's Dictionary | oxfordlearnersdictionaries.com | Designed for ESL, CEFR levels, collocations |
+| Merriam-Webster Learner's | learnersdictionary.com | Simplified definitions, example sentences |
+| Longman Dictionary | ldoceonline.com | Frequency info, corpus examples, pronunciation |
+| Macmillan Dictionary | macmillandictionary.com | Thesaurus integrated, buzzword entries |
+| WordReference | wordreference.com | Multilingual, active forums for usage questions |
+| Thesaurus.com | thesaurus.com | Synonyms, antonyms, word strength slider |
+| Power Thesaurus | powerthesaurus.org | Community-ranked synonyms/antonyms |
+| Vocabulary.com | vocabulary.com | Adaptive learning, contextual definitions |
+| Wiktionary | en.wiktionary.org | Free, multilingual, etymologies |
+| Google Dictionary | (Chrome extension) | Instant double-click definitions |
+| YouGlish | youglish.com | See any word pronounced in real YouTube contexts |
+
+---
+
+#### 🗣️ Idioms & Phrases (8)
+
+| Resource | URL | Description |
+|---|---|---|
+| The Idioms | theidioms.com | 15,000+ idioms, searchable, with examples |
+| UsingEnglish Idioms | usingenglish.com/reference/idioms | Categorized idiom dictionary |
+| Phrase Finder | phrases.org.uk | Origins and meanings of phrases |
+| English Club Idioms | englishclub.com/vocabulary/idioms.htm | Categorized, quiz-linked |
+| Idioms Online | idioms.online | Modern idioms with clear explanations |
+| FluentU Idioms List | fluentu.com/blog/english/english-idioms | Blog-style, grouped thematically |
+| Smart Words Idioms | smart-words.org/quotes-sayings/idioms-meaning.html | Concise list with meanings |
+| Know Your Phrase | knowyourphrase.com | Origins, examples, alphabetical |
+
+---
+
+#### 📝 Grammar References & Practice (12)
+
+| Resource | URL | Description |
+|---|---|---|
+| Grammarly Blog | grammarly.com/blog | Rules explained in plain language |
+| Grammar Monster | grammar-monster.com | Clear lessons, free exercises, printables |
+| Purdue OWL | owl.purdue.edu | Academic writing & grammar authority |
+| English Grammar Online (ego4u) | ego4u.com | Tenses, exercises, explanations |
+| Perfect English Grammar | perfect-english-grammar.com | Tense charts, exercises, PDF downloads |
+| English Page | englishpage.com | Verb tense tutorials with timeline visuals |
+| British Council Grammar | learnenglish.britishcouncil.org/grammar | CEFR-leveled, interactive exercises |
+| GrammarBook.com | grammarbook.com | Rules, quizzes, tip of the day |
+| Grammar Bytes | chompchomp.com | Fun exercises, handouts, presentation slides |
+| NoRedInk | noredink.com | Adaptive grammar practice (free tier) |
+| Towson OWL | towson.edu/owl | Grammar exercises with answers |
+| Daily Grammar | dailygrammar.com | Short daily lessons via email/archive |
+
+---
+
+#### 🎧 Listening & Pronunciation (10)
+
+| Resource | URL | Description |
+|---|---|---|
+| BBC Learning English | bbc.co.uk/learningenglish | News-based lessons, pronunciation, grammar |
+| VOA Learning English | learningenglish.voanews.com | Slow-read news, leveled content |
+| Elllo | elllo.org | 3,000+ listening lessons with transcripts |
+| Randall's ESL Cyber Lab | esl-lab.com | Listening quizzes by level |
+| TED Talks | ted.com | Authentic English, subtitles, transcripts |
+| Forvo | forvo.com | Native pronunciation of any word |
+| Rachel's English | rachelsenglish.com | American pronunciation, mouth diagrams |
+| Sounds of Speech | soundsofspeech.uiowa.edu | Interactive phonetics, animated mouth |
+| English Central | englishcentral.com | Watch, learn, speak with AI feedback |
+| Speechling | speechling.com | Free pronunciation coach recordings |
+
+---
+
+#### 📚 Reading & Vocabulary Building (10)
+
+| Resource | URL | Description |
+|---|---|---|
+| News in Levels | newsinlevels.com | Same news story in 3 difficulty levels |
+| Breaking News English | breakingnewsenglish.com | Graded news lessons with exercises |
+| ReadTheory | readtheory.org | Adaptive reading comprehension |
+| Lingua.com | lingua.com | Reading texts by CEFR level |
+| Simple English Wikipedia | simple.wikipedia.org | Simplified articles for learners |
+| Newsela | newsela.com | Adjustable reading levels |
+| English e-Reader | english-e-reader.net | Graded readers, free downloads |
+| LearnEnglish - British Council Reading | learnenglish.britishcouncil.org/skills/reading | Leveled reading with tasks |
+| Quill.org | quill.org | Free writing & grammar activities |
+| Word Hippo | wordhippo.com | Meanings, rhymes, translations, forms |
+
+---
+
+#### ✍️ Writing Tools & Practice (8)
+
+| Resource | URL | Description |
+|---|---|---|
+| Hemingway Editor | hemingwayapp.com | Readability analysis, simplify writing |
+| LanguageTool | languagetool.org | Free grammar & style checker |
+| Write & Improve (Cambridge) | writeandimprove.com | AI-scored writing practice by CEFR level |
+| Ludwig.guru | ludwig.guru | Search for English sentences in context |
+| Reverso Context | context.reverso.net | Contextual translations, usage examples |
+| Sentence Stack | sentencestack.com | Sentence building practice |
+| Essay Punch | essaypunch.com | Guided essay writing for learners |
+| Paragraph Punch | paragraphpunch.com | Step-by-step paragraph construction |
+
+---
+
+#### 🧑‍🏫 Teacher & Classroom Resources (8)
+
+| Resource | URL | Description |
+|---|---|---|
+| ISL Collective | en.islcollective.com | Free printable worksheets by teachers |
+| Busy Teacher | busyteacher.org | 20,000+ worksheets, lesson plans |
+| ESL Printables | eslprintables.com | Worksheet exchange community |
+| Teach This | teach-this.com | Ready-made activities and games |
+| Road to Grammar | roadtogrammar.com | Quizzes and teaching materials |
+| UsingEnglish | usingenglish.com | Forums, tools, handouts |
+| Dave's ESL Cafe | eslcafe.com | Job boards, idea exchange, quizzes |
+| Lanternfish ESL | bogglesworldesl.com | Worksheets, flashcards, phonics materials |
+
+---
+
+#### 🎮 Interactive & Game-Based Learning (8)
+
+| Resource | URL | Description |
+|---|---|---|
+| Duolingo | duolingo.com | Gamified lessons, streaks, leaderboards |
+| Quizlet | quizlet.com | Flashcard sets, learn mode, community decks |
+| Kahoot | kahoot.com | Competitive quizzes (great for classrooms) |
+| Baamboozle | baamboozle.com | Free game-based learning platform |
+| Wordwall | wordwall.net | Custom interactive games and quizzes |
+| ESL Games Plus | eslgamesplus.com | Grammar and vocabulary games |
+| Lyrics Training | lyricstraining.com | Learn English through song lyrics |
+| Freerice | freerice.com | Vocabulary quiz that donates rice (UN WFP) |
+
+---
+
+#### 🧪 Test Prep (IELTS, TOEFL, etc.) (6)
+
+| Resource | URL | Description |
+|---|---|---|
+| IELTS Liz | ieltsliz.com | Free IELTS tips, lessons, practice tests |
+| IELTS Simon | ielts-simon.com | Ex-examiner advice, model answers |
+| TOEFL Resources | toeflresources.com | Free practice, strategies |
+| ETS TOEFL | ets.org/toefl | Official practice, test info |
+| Exam English | examenglish.com | Practice tests for Cambridge, IELTS, TOEFL |
+| Magoosh | magoosh.com/ielts | Video lessons and practice questions |
+
+---
+
+**TOTAL RESOURCES: 82 entries across 9 categories**
+
+*(Target: 100+ at launch — fill remaining slots from bookmarked sites during content loading phase)*
+
+---
+
+## SECTION 3: LEARN (Daily-Use Knowledge Cards)
+
+Flashcard-style grid. Each card: **Front (term/phrase) → Back (meaning, example, notes, level tag)**
+
+---
+
+### 3A: Vocabulary Cards (target: 100+)
+
+**Organized by theme clusters:**
+
+| Theme | Example Words (10–15 per theme) |
+|---|---|
+| Everyday Actions | commute, purchase, postpone, hesitate, accomplish, negotiate, struggle, attempt, recommend, participate |
+| Emotions & Feelings | anxious, thrilled, frustrated, overwhelmed, content, relieved, envious, nostalgic, grateful, indifferent |
+| Describing People | ambitious, stubborn, generous, arrogant, modest, reliable, gullible, resourceful, compassionate, introverted |
+| Work & Career | deadline, promotion, resign, collaborate, supervise, proficiency, freelance, intern, revenue, negotiate |
+| Travel & Places | itinerary, destination, accommodation, customs, departure, currency, landmark, souvenir, layover, expedition |
+| Health & Body | symptom, diagnosis, prescription, chronic, contagious, fatigue, remedy, immunity, allergy, wellness |
+| Technology | algorithm, bandwidth, encryption, interface, repository, debug, authenticate, deploy, cache, latency |
+| Academic Words (AWL) | analyze, concept, evaluate, significant, approach, context, estimate, interpret, theory, variable |
+
+**Total: 8 themes × ~15 words = ~120 vocabulary cards**
+
+---
+
+### 3B: Idioms & Phrases Cards (target: 80+)
+
+| Category | Examples |
+|---|---|
+| Body Idioms | cost an arm and a leg, cold shoulder, keep an eye on, play it by ear, break a leg |
+| Animal Idioms | let the cat out of the bag, raining cats and dogs, elephant in the room, hold your horses, wolf in sheep's clothing |
+| Food Idioms | piece of cake, spill the beans, egg on your face, butter someone up, in a nutshell |
+| Color Idioms | once in a blue moon, caught red-handed, green with envy, black sheep, golden opportunity |
+| Money & Business | break the bank, foot the bill, cut corners, ballpark figure, go the extra mile |
+| Time Idioms | in the nick of time, kill time, around the clock, time flies, behind the times |
+| Relationship Idioms | see eye to eye, get along, fall out with, hit it off, on the same page |
+| General Common | break the ice, beat around the bush, bite the bullet, blessing in disguise, burn the midnight oil |
+
+**Total: 8 categories × ~10 = ~80 idiom cards**
+
+---
+
+### 3C: Daily Facts / Did You Know? Cards (target: 40+)
+
+Quick, interesting English-language facts that teach something:
+
+| # | Fact |
+|---|---|
+| 1 | "Set" has the most definitions of any English word — over 430 in the OED. |
+| 2 | The sentence "The quick brown fox jumps over a lazy dog" uses every letter of the alphabet. (Pangram) |
+| 3 | English has borrowed words from over 350 languages. |
+| 4 | "I am" is the shortest complete sentence in English. |
+| 5 | The dot over 'i' and 'j' is called a "tittle." |
+| 6 | "Dreamt" is the only common English word ending in "mt." |
+| 7 | A word that reads the same backward is a palindrome: racecar, level, madam. |
+| 8 | "E" is the most common letter in English, appearing in ~11% of all words. |
+| 9 | "Pneumonoultramicroscopicsilicovolcanoconiosis" is the longest word in major dictionaries (45 letters). |
+| 10 | The word "goodbye" is a contraction of "God be with ye." |
+| 11 | English is the official language of the skies — all pilots communicate in English. |
+| 12 | "Literally" now also means "figuratively" in most modern dictionaries. |
+| 13 | The oldest English word still in use is "I." |
+| 14 | There are more English learners in China than English speakers in the USA. |
+| 15 | "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo" is a grammatically correct sentence. |
+| 16 | A contranym is a word that is its own opposite: "sanction" (approve / penalize), "dust" (remove dust / sprinkle dust). |
+| 17 | Shakespeare invented over 1,700 words including "lonely," "generous," and "assassination." |
+| 18 | The plural of "octopus" can be "octopuses," "octopi," or "octopodes." |
+| 19 | "Rhythm" is the longest common English word without a vowel (a, e, i, o, u). |
+| 20 | English added approximately 1,000 new words in 2023 alone. |
+
+*(Expand to 40+ during content loading — mix grammar tips, word origins, fun records)*
+
+---
+
+### 3D: Phrasal Verbs Cards (target: 50+)
+
+| Phrasal Verb | Meaning | Example |
+|---|---|---|
+| bring up | mention / raise a child | She **brought up** an important point. |
+| call off | cancel | They **called off** the meeting. |
+| come across | find by chance | I **came across** an old photo. |
+| figure out | understand / solve | Can you **figure out** this puzzle? |
+| give up | quit / stop trying | Don't **give up** on your dreams. |
+| look forward to | anticipate with pleasure | I **look forward to** hearing from you. |
+| put off | postpone | He **put off** the decision. |
+| run out of | exhaust supply | We **ran out of** milk. |
+| turn down | reject / lower volume | She **turned down** the offer. |
+| get along with | have a good relationship | Do you **get along with** your neighbors? |
+
+*(Expand to 50+ — organized by frequency and level)*
+
+---
+
+### 3E: Confusing Word Pairs Cards (target: 30+)
+
+| Pair | Difference |
+|---|---|
+| affect / effect | Affect = verb (influence); Effect = noun (result) |
+| then / than | Then = time; Than = comparison |
+| its / it's | Its = possessive; It's = it is / it has |
+| their / there / they're | Possession / place / they are |
+| loose / lose | Loose = not tight; Lose = fail to keep |
+| advice / advise | Advice = noun; Advise = verb |
+| compliment / complement | Praise / complete |
+| principal / principle | Head of school / fundamental rule |
+| stationary / stationery | Not moving / writing supplies |
+| borrow / lend | Take temporarily / give temporarily |
+
+*(Expand to 30+)*
+
+---
+
+### LEARN Section Summary
+
+| Sub-section | Card Count (target) |
+|---|---|
+| Vocabulary | 120+ |
+| Idioms & Phrases | 80+ |
+| Daily Facts | 40+ |
+| Phrasal Verbs | 50+ |
+| Confusing Word Pairs | 30+ |
+| **TOTAL** | **320+ cards** |
+
+---
+
+## SECTION 4: SITE STRUCTURE & PAGE MAP
+
+```
+HOME
+├── /lessons
+│   ├── /lessons/parts-of-speech
+│   │   ├── nouns
+│   │   ├── pronouns
+│   │   ├── verbs
+│   │   ├── adjectives
+│   │   ├── adverbs
+│   │   ├── prepositions
+│   │   ├── conjunctions
+│   │   └── interjections-determiners
+│   ├── /lessons/tenses
+│   │   ├── simple-present
+│   │   ├── present-continuous
+│   │   ├── ... (13 tense pages)
+│   │   └── tense-overview-timeline
+│   ├── /lessons/voice
+│   │   ├── active-voice
+│   │   └── passive-voice
+│   ├── /lessons/narration
+│   │   ├── reported-statements
+│   │   ├── reported-questions
+│   │   └── reported-commands
+│   └── /lessons/conditionals
+│       ├── zero-conditional
+│       ├── first-conditional
+│       ├── second-conditional
+│       └── third-conditional-mixed
+│
+├── /resources
+│   ├── (grid with filter: category, level, type)
+│   └── categories:
+│       ├── dictionaries
+│       ├── idioms-phrases
+│       ├── grammar
+│       ├── listening-pronunciation
+│       ├── reading-vocabulary
+│       ├── writing-tools
+│       ├── teacher-resources
+│       ├── interactive-games
+│       └── test-prep
+│
+├── /learn
+│   ├── /learn/vocabulary (flashcard grid, filter by theme)
+│   ├── /learn/idioms (flashcard grid, filter by category)
+│   ├── /learn/facts (card grid or carousel)
+│   ├── /learn/phrasal-verbs (flashcard grid)
+│   └── /learn/confusing-words (flashcard grid)
+│
+├── /about
+├── /how-to-use
+└── /teacher-hub (curated links + submission form)
+```
+
+---
+
+## SECTION 5: DATA SCHEMAS (JSON-ready for CMS/Builder)
+
+### Lesson Schema
+```json
+{
+  "id": "simple-present",
+  "title": "Simple Present Tense",
+  "module": "tenses",
+  "level": "A1-A2",
+  "objectives": [
+    "Understand when to use simple present",
+    "Form affirmative, negative, and question sentences",
+    "Identify signal words"
+  ],
+  "formula": "Subject + V1 (s/es for he/she/it)",
+  "content_sections": [
+    {
+      "heading": "When do we use it?",
+      "body": "Facts, habits, routines, general truths..."
+    }
+  ],
+  "visual_sentence": {
+    "sentence": "She teaches English every day.",
+    "tokens": [
+      { "word": "She", "pos": "pronoun", "color": "#8B5CF6" },
+      { "word": "teaches", "pos": "verb", "color": "#EF4444" },
+      { "word": "English", "pos": "noun", "color": "#3B82F6" },
+      { "word": "every day", "pos": "adverb", "color": "#F59E0B" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "question": "She ___ to school every morning.",
+      "options": ["go", "goes", "going", "gone"],
+      "answer": 1
+    }
+  ],
+  "related_resources": ["british-council-grammar", "ego4u-tenses"]
+}
+```
+
+### Resource Schema
+```json
+{
+  "id": "cambridge-dictionary",
+  "title": "Cambridge Dictionary",
+  "url": "https://dictionary.cambridge.org",
+  "thumbnail": "/images/resources/cambridge.png",
+  "provider": "Cambridge University Press",
+  "category": "dictionaries",
+  "type": "website",
+  "level_tags": ["all-levels"],
+  "description": "Comprehensive dictionary with pronunciation, grammar info, and CEFR levels.",
+  "topics": ["vocabulary", "pronunciation", "grammar"],
+  "featured": true
+}
+```
+
+### Flashcard Schema (Learn Section)
+```json
+{
+  "id": "idiom-piece-of-cake",
+  "section": "idioms",
+  "front_text": "Piece of cake",
+  "back_text": "Something very easy to do",
+  "examples": ["The test was a piece of cake!"],
+  "category": "food-idioms",
+  "level": "A2-B1",
+  "tags": ["idiom", "informal", "common"]
+}
+```
+
+---
+
+## SECTION 6: COMPONENT & DESIGN SPECS (for AI Builder)
+
+### Global Design Tokens
+```
+Primary Color:     #2563EB (blue-600)
+Secondary Color:   #8B5CF6 (violet-500)
+Success:           #10B981 (emerald-500)
+Warning:           #F59E0B (amber-500)
+Error:             #EF4444 (red-500)
+Background:        #FFFFFF (light) / #0F172A (dark)
+Text Primary:      #1E293B (light) / #F1F5F9 (dark)
+Font:              Inter (body), JetBrains Mono (code/formulas)
+Border Radius:     8px (cards), 12px (modals)
+Shadow:            0 1px 3px rgba(0,0,0,0.1)
+```
+
+### Key Components to Build
+
+| Component | Behavior |
+|---|---|
+| `NavBar` | Logo, Home, Lessons (dropdown), Resources, Learn (dropdown), About. Mobile hamburger. |
+| `SearchBar` | Global search across all sections, debounced, results dropdown |
+| `FilterBar` | Pills/chips for category, level, type. Toggle active state. |
+| `ResourceCard` | Thumbnail, title, category badge, level badge, description (2 lines), click → open in new tab or modal |
+| `LessonPage` | Single-column, sections: objective box, explanation blocks, VisualSentence component, exercise accordion |
+| `VisualSentence` | Horizontal token chips, each color-coded by POS, tooltip on hover showing POS label |
+| `FlashcardGrid` | Responsive grid (2-col mobile, 3-col tablet, 4-col desktop), filter bar above |
+| `FlashcardItem` | Click/tap flips (CSS 3D transform), front shows term, back shows definition + example + level tag + share button |
+| `ExerciseBlock` | MCQ radio buttons, submit → show correct/incorrect with explanation |
+| `Footer` | Links, credits, "Built for ESL learners" tagline |
+
+---
+
+## SECTION 7: BUILD SEQUENCE (for AI Builder)
+
+Feed these to your AI web-builder **in this order:**
+
+### Prompt 1 — Scaffold & Home
+> "Create a Next.js (or chosen framework) project with Tailwind CSS. Build the NavBar with dropdown menus for Lessons (Parts of Speech, Tenses, Voice, Narration, Conditionals) and Learn (Vocabulary, Idioms, Facts, Phrasal Verbs, Confusing Words). Build the Home page with a hero section ('Master English — Your Free Resource Hub'), a global search bar, and three feature cards linking to Lessons, Resources, and Learn."
+
+### Prompt 2 — Resource Grid
+> "Build the /resources page. Load resources from a JSON file (schema: id, title, url, thumbnail, category, type, level_tags, description, topics, featured). Display as a responsive card grid. Add a FilterBar with category pills (Dictionaries, Grammar, Listening, Reading, Writing, Teacher, Games, Test Prep, Idioms) and level pills (Beginner, Intermediate, Advanced, All). Each card shows thumbnail, title, category badge, and description. Clicking opens the URL in a new tab."
+
+### Prompt 3 — Lesson Template
+> "Build the /lessons/[slug] dynamic page. Load lesson data from JSON (schema provided). Render: objectives in a highlighted box, content sections with headings and body text, a VisualSentence component (colored token chips with POS tooltips), and an ExerciseBlock with MCQ questions that show correct/incorrect feedback on submit. Add 'Previous/Next Lesson' navigation."
+
+### Prompt 4 — Learn / Flashcard Grid
+> "Build the /learn/[section] page. Load flashcard data from JSON. Display as a responsive flip-card grid. Each card front shows the term; clicking triggers a 3D flip animation revealing the back with definition, example sentence, level tag, and a copy-link share button. Add FilterBar for category and level. Add a bookmark button that saves to localStorage."
+
+### Prompt 5 — Search, Polish, Deploy
+> "Add global search: index all lessons (title, objectives), resources (title, description, topics), and flashcards (front_text, back_text). Show grouped results in a dropdown. Add dark mode toggle. Ensure full mobile responsiveness. Add meta tags and Open Graph for sharing. Prepare for static export and deploy to Vercel/Netlify."
+
+---
+
+## SECTION 8: CONTENT LOADING CHECKLIST
+
+| Task | Count | Format | Status |
+|---|---|---|---|
+| Write lesson content (36 lessons) | 36 | JSON/Markdown | ◻ |
+| Curate resource entries | 100+ | JSON | ◻ |
+| Create vocabulary flashcards | 120+ | JSON | ◻ |
+| Create idiom flashcards | 80+ | JSON | ◻ |
+| Write daily facts | 40+ | JSON | ◻ |
+| Create phrasal verb cards | 50+ | JSON | ◻ |
+| Create confusing words cards | 30+ | JSON | ◻ |
+| Collect/create resource thumbnails | 100+ | PNG/WebP | ◻ |
+| Write exercise questions (3 per lesson) | 108 | JSON | ◻ |
+| Create visual sentence data | 36 | JSON | ◻ |
+
+---
+
+## Quick-Reference Totals
+
+| Section | Items |
+|---|---|
+| Lessons | 36 micro-lessons across 6 modules |
+| Resources | 82+ curated sites across 9 categories (target 100+) |
+| Learn Cards | 320+ flashcards across 5 types |
+| Pages | ~50 unique pages |
+| Exercises | 108+ practice questions |
+
+---
+
+**This plan is builder-ready.** Copy the relevant section, paste into your AI web-builder, and follow the build sequence in Section 7. Each prompt is self-contained and references the schemas from Section 5.
