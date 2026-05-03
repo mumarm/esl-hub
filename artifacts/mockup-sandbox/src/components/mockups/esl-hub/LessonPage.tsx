@@ -35,14 +35,19 @@ const EXERCISES = [
 ];
 
 const SIDE_LESSONS = [
-  { n: 1, t: "Nouns", done: true },
-  { n: 2, t: "Pronouns", done: true },
-  { n: 3, t: "Verbs", current: true },
-  { n: 4, t: "Adjectives" },
-  { n: 5, t: "Adverbs" },
-  { n: 6, t: "Prepositions" },
-  { n: 7, t: "Conjunctions" },
-  { n: 8, t: "Interjections & Determiners" },
+  { n: 1, t: "Simple Present", current: true },
+  { n: 2, t: "Present Continuous" },
+  { n: 3, t: "Present Perfect" },
+  { n: 4, t: "Present Perfect Continuous" },
+  { n: 5, t: "Simple Past" },
+  { n: 6, t: "Past Continuous" },
+  { n: 7, t: "Past Perfect" },
+  { n: 8, t: "Past Perfect Continuous" },
+  { n: 9, t: "Simple Future" },
+  { n: 10, t: "Future Continuous" },
+  { n: 11, t: "Future Perfect" },
+  { n: 12, t: "Future Perfect Continuous" },
+  { n: 13, t: "Tense Overview & Timeline" },
 ];
 
 export function LessonPage() {
@@ -234,12 +239,12 @@ export function LessonPage() {
         <aside className="space-y-5 lg:sticky lg:top-20 lg:self-start">
           <div className="rounded-lg border border-slate-200 bg-white p-5">
             <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-              Module A · Parts of Speech
+              Module B · Tenses
             </div>
             <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
-              <div className="h-full w-1/4 rounded-full bg-gradient-to-r from-blue-600 to-violet-500" />
+              <div className="h-full w-[8%] rounded-full bg-gradient-to-r from-blue-600 to-violet-500" />
             </div>
-            <div className="mt-1.5 text-xs text-slate-500">2 of 8 lessons</div>
+            <div className="mt-1.5 text-xs text-slate-500">1 of 13 lessons</div>
 
             <ul className="mt-4 space-y-1">
               {SIDE_LESSONS.map((l) => (
@@ -252,17 +257,13 @@ export function LessonPage() {
                         : "text-slate-700 hover:bg-slate-50"
                     }`}
                   >
-                    {l.done ? (
-                      <CheckCircle2 className="h-4 w-4 text-green-500" />
-                    ) : (
-                      <span
-                        className={`grid h-4 w-4 place-items-center rounded-full text-[10px] ${
-                          l.current ? "bg-blue-600 text-white" : "bg-slate-200 text-slate-600"
-                        }`}
-                      >
-                        {l.n}
-                      </span>
-                    )}
+                    <span
+                      className={`grid h-4 w-4 place-items-center rounded-full text-[10px] ${
+                        l.current ? "bg-blue-600 text-white" : "bg-slate-200 text-slate-600"
+                      }`}
+                    >
+                      {l.n}
+                    </span>
                     {l.t}
                   </a>
                 </li>

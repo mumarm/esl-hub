@@ -45,7 +45,7 @@ const FEATURES = [
 
 export function Home() {
   return (
-    <PageShell active="home">
+    <PageShell active="home" showLessonsDropdown showLearnDropdown>
       {/* HERO */}
       <section className="rounded-lg border border-slate-200 bg-white p-10 shadow-sm">
         <div className="mx-auto max-w-3xl text-center">

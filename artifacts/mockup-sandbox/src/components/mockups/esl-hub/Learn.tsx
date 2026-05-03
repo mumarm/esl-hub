@@ -8,13 +8,14 @@ type Card = {
   level: string;
   category: string;
   flipped?: boolean;
+  midFlip?: boolean;
   bookmarked?: boolean;
 };
 
 const CARDS: Card[] = [
   { front: "Commute", back: "To travel between home and work regularly.", example: "She commutes to the city by train.", level: "B1", category: "Everyday Actions" },
-  // Mid-flip / showing back
-  { front: "Piece of cake", back: "Something very easy to do.", example: "The test was a piece of cake!", level: "A2", category: "Food Idioms", flipped: true, bookmarked: true },
+  // Card shown mid-flip (3D rotated ~50°) to demonstrate the flip animation
+  { front: "Piece of cake", back: "Something very easy to do.", example: "The test was a piece of cake!", level: "A2", category: "Food Idioms", midFlip: true, bookmarked: true },
   { front: "Bring up", back: "To mention or to raise a child.", example: "She brought up an important point.", level: "B1", category: "Phrasal Verbs" },
   { front: "affect / effect", back: "Affect = verb (influence). Effect = noun (result).", example: "Sleep affects your mood. The effect was clear.", level: "B2", category: "Confusing Words" },
   { front: "Anxious", back: "Feeling worried or nervous.", example: "He was anxious before the interview.", level: "B1", category: "Emotions" },
@@ -48,12 +49,31 @@ function Pill({ children, active, tone = "violet" }: { children: React.ReactNode
 
 function FlashcardItem({ card }: { card: Card }) {
   const isBack = card.flipped;
+  const isMidFlip = card.midFlip;
   return (
-    <div className="group relative aspect-[4/3] perspective">
+    <div
+      className="group relative aspect-[4/3]"
+      style={{ perspective: "900px" }}
+    >
+      {/* Mid-flip indicator badge */}
+      {isMidFlip && (
+        <div className="absolute -top-2 left-1/2 z-20 -translate-x-1/2 rounded-full bg-gradient-to-r from-blue-600 to-violet-500 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white shadow">
+          Flipping…
+        </div>
+      )}
       <div
         className={`relative h-full w-full rounded-lg border bg-white shadow-sm transition-transform duration-500 ${
-          isBack ? "border-violet-300 ring-2 ring-violet-200" : "border-slate-200"
+          isBack || isMidFlip ? "border-violet-300 ring-2 ring-violet-200" : "border-slate-200"
         }`}
+        style={
+          isMidFlip
+            ? {
+                transform: "rotateY(55deg)",
+                transformStyle: "preserve-3d",
+                boxShadow: "0 20px 40px -15px rgba(139,92,246,0.45)",
+              }
+            : undefined
+        }
       >
         {/* Bookmark */}
         <button
