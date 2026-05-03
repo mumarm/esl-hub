@@ -1,96 +1,99 @@
-import { BookOpen, Clock, ChevronRight, Filter } from "lucide-react";
+import { BookOpen, ChevronRight } from "lucide-react";
 import { PageShell } from "./_shared/NavBar";
 
 const MODULES = [
   {
-    n: 1,
-    title: "Greetings & Introductions",
-    desc: "Say hello, introduce yourself, and meet new people with confidence.",
+    n: "A",
+    slug: "parts-of-speech",
+    title: "Parts of Speech",
+    desc: "The 8 building blocks of English grammar.",
     color: "from-blue-600 to-blue-500",
     lessons: [
-      "Hello & Goodbye",
-      "Introducing Yourself",
-      "Asking Names & Origins",
-      "Polite Small Talk",
-      "Formal vs Informal",
-      "Practice Dialogues",
+      "Nouns: People, Places, Things & Ideas",
+      "Pronouns: Replacing Nouns",
+      "Verbs: The Action & State Words",
+      "Adjectives: Describing Nouns",
+      "Adverbs: How, When, Where, How Much",
+      "Prepositions: Showing Relationships",
+      "Conjunctions: Connecting Ideas",
+      "Interjections & Determiners",
     ],
   },
   {
-    n: 2,
-    title: "Daily Routines",
-    desc: "Talk about your day, time, and habits.",
+    n: "B",
+    slug: "tenses",
+    title: "Tenses",
+    desc: "All 12 tenses + a master timeline overview.",
     color: "from-blue-500 to-violet-500",
     lessons: [
-      "Telling the Time",
-      "Morning Routines",
-      "At Work / At School",
-      "Evening Activities",
-      "Frequency Adverbs",
-      "Routine Practice",
+      "Simple Present",
+      "Present Continuous",
+      "Present Perfect",
+      "Present Perfect Continuous",
+      "Simple Past",
+      "Past Continuous",
+      "Past Perfect",
+      "Past Perfect Continuous",
+      "Simple Future (will / going to)",
+      "Future Continuous",
+      "Future Perfect",
+      "Future Perfect Continuous",
+      "Tense Overview & Timeline",
     ],
   },
   {
-    n: 3,
-    title: "Food & Dining",
-    desc: "Order, recommend, and chat about food.",
+    n: "C",
+    slug: "voice",
+    title: "Voice",
+    desc: "Active and passive voice across all tenses.",
     color: "from-violet-500 to-violet-400",
-    lessons: [
-      "Foods & Drinks",
-      "At a Restaurant",
-      "Likes & Dislikes",
-      "Cooking Verbs",
-      "Cultural Foods",
-      "Menu Practice",
-    ],
+    lessons: ["Active Voice", "Passive Voice"],
   },
   {
-    n: 4,
-    title: "Travel & Directions",
-    desc: "Get around, ask for help, and book a trip.",
+    n: "D",
+    slug: "narration",
+    title: "Narration / Reported Speech",
+    desc: "Direct vs. indirect speech with backshift rules.",
     color: "from-blue-600 to-violet-500",
     lessons: [
-      "Asking Directions",
-      "Public Transport",
-      "At the Airport",
-      "Hotels & Bookings",
-      "Tourist Phrases",
-      "Travel Stories",
+      "Direct vs. Indirect Speech — Statements",
+      "Reported Questions",
+      "Reported Commands, Requests & Exclamations",
     ],
   },
   {
-    n: 5,
-    title: "Work & Career",
-    desc: "Workplace English, meetings, and emails.",
+    n: "E",
+    slug: "conditionals",
+    title: "Conditionals",
+    desc: "Zero, first, second, third & mixed conditionals.",
     color: "from-violet-600 to-blue-500",
     lessons: [
-      "Job Titles & Departments",
-      "Meeting English",
-      "Writing Emails",
-      "Phone Calls",
-      "Job Interviews",
-      "Office Small Talk",
+      "Zero Conditional",
+      "First Conditional",
+      "Second Conditional",
+      "Third Conditional & Mixed",
     ],
   },
   {
-    n: 6,
-    title: "Culture & Idioms",
-    desc: "Sound natural with common idioms and culture cues.",
+    n: "F",
+    slug: "essential-grammar",
+    title: "Essential Grammar Topics",
+    desc: "The high-impact rules every learner needs.",
     color: "from-blue-700 to-violet-600",
     lessons: [
-      "Common Idioms",
-      "Phrasal Verbs",
-      "British vs American",
-      "Slang & Informal",
-      "Cultural Etiquette",
-      "Idiom Practice",
+      "Subject-Verb Agreement",
+      "Articles (a, an, the) Deep Dive",
+      "Modal Verbs",
+      "Gerunds vs. Infinitives",
+      "Relative Clauses",
+      "Common ESL Errors & Confusing Words",
     ],
   },
 ];
 
 export function LessonsIndex() {
   return (
-    <PageShell active="lessons">
+    <PageShell active="lessons" showLessonsDropdown>
       {/* HEADER */}
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
@@ -99,19 +102,16 @@ export function LessonsIndex() {
           </span>
           <h1 className="mt-1 text-3xl font-semibold tracking-tight text-slate-900">Lessons</h1>
           <p className="mt-1 max-w-2xl text-slate-600">
-            36 micro-lessons across 6 modules. Pick a module to start — each lesson takes about 5
-            minutes.
+            36 micro-lessons across 6 grammar modules. Each lesson follows a single template:
+            objective → explanation → visual examples → practice exercises.
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <button className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">
-            <Filter className="h-4 w-4" /> Filter
-          </button>
-          <select className="h-9 rounded-md border border-slate-200 bg-white px-3 text-sm text-slate-700">
+          <select className="h-9 rounded-lg border border-slate-200 bg-white px-3 text-sm text-slate-700">
             <option>All levels</option>
-            <option>Beginner</option>
-            <option>Intermediate</option>
-            <option>Advanced</option>
+            <option>A1 – A2</option>
+            <option>B1 – B2</option>
+            <option>C1 – C2</option>
           </select>
         </div>
       </div>
@@ -134,16 +134,15 @@ export function LessonsIndex() {
       <div className="mt-8 grid gap-5 md:grid-cols-2">
         {MODULES.map((m) => (
           <div
-            key={m.n}
+            key={m.slug}
             className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm transition hover:shadow-md"
           >
-            {/* Color band */}
             <div className={`h-1.5 w-full bg-gradient-to-r ${m.color}`} />
             <div className="p-6">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-                    Module {m.n}
+                    Module {m.n} · {m.lessons.length} lessons
                   </div>
                   <h3 className="mt-1 text-lg font-semibold text-slate-900">{m.title}</h3>
                   <p className="mt-1 text-sm text-slate-600">{m.desc}</p>
@@ -155,12 +154,11 @@ export function LessonsIndex() {
                 </div>
               </div>
 
-              {/* Lessons list */}
               <ul className="mt-4 space-y-1.5">
-                {m.lessons.map((l, i) => (
+                {m.lessons.slice(0, 6).map((l, i) => (
                   <li
                     key={l}
-                    className="flex items-center justify-between rounded-md px-2.5 py-1.5 text-sm text-slate-700 hover:bg-slate-50"
+                    className="flex items-center justify-between rounded-lg px-2.5 py-1.5 text-sm text-slate-700 hover:bg-slate-50"
                   >
                     <span className="flex items-center gap-2">
                       <span className="grid h-5 w-5 place-items-center rounded-full bg-slate-100 text-[11px] font-medium text-slate-600">
@@ -168,18 +166,18 @@ export function LessonsIndex() {
                       </span>
                       {l}
                     </span>
-                    <span className="flex items-center gap-3 text-xs text-slate-400">
-                      <span className="inline-flex items-center gap-1">
-                        <Clock className="h-3 w-3" /> 5m
-                      </span>
-                      <ChevronRight className="h-4 w-4 text-slate-300" />
-                    </span>
+                    <ChevronRight className="h-4 w-4 text-slate-300" />
                   </li>
                 ))}
+                {m.lessons.length > 6 && (
+                  <li className="px-2.5 py-1.5 text-xs text-slate-500">
+                    + {m.lessons.length - 6} more lessons
+                  </li>
+                )}
               </ul>
 
               <button className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-blue-600 hover:gap-1.5">
-                Start module <ChevronRight className="h-4 w-4" />
+                Open module <ChevronRight className="h-4 w-4" />
               </button>
             </div>
           </div>
