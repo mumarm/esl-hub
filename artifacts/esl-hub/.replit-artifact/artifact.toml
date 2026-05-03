@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ESL Resource Hub"
+version = "1.0.0"
+id = "artifacts/esl-hub"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 26108
+
+[services.development]
+run = "pnpm --filter @workspace/esl-hub run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/esl-hub", "run", "build" ]
+publicDir = "artifacts/esl-hub/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "26108"
+BASE_PATH = "/"
