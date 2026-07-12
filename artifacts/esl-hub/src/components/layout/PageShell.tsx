@@ -2,7 +2,7 @@ import React from "react";
 import { NavBar } from "./NavBar";
 import { Footer } from "./Footer";
 
-type Active = "home" | "lessons" | "resources" | "learn" | "about";
+type Active = "home" | "lessons" | "resources" | "learn" | "about" | "teacher-hub";
 
 export function PageShell({ active, children }: { active?: Active; children: React.ReactNode }) {
   return (

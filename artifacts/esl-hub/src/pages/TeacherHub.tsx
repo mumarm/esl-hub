@@ -7,7 +7,7 @@ export default function TeacherHub() {
   const teacherResources = RESOURCES.filter(r => r.cat === "Teacher Resources");
 
   return (
-    <PageShell>
+    <PageShell active="teacher-hub">
       <div className="max-w-3xl mx-auto py-10 animate-in fade-in slide-in-from-bottom-4 duration-500">
         <span className="text-xs font-semibold uppercase tracking-wide text-blue-600">For Educators</span>
         <h1 className="mt-1 text-3xl font-semibold tracking-tight text-slate-900 mb-6">Teacher Hub</h1>

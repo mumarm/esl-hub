@@ -112,13 +112,6 @@ export function NavBar({ active }: { active?: Active }) {
             ))}
           </Dropdown>
 
-          <Link
-            to="/resources"
-            className={`${linkBase} ${active === "resources" ? activeCls : idleCls}`}
-          >
-            Resources
-          </Link>
-
           <Dropdown
             label="Learn"
             to="/learn"
@@ -143,6 +136,13 @@ export function NavBar({ active }: { active?: Active }) {
               </Link>
             ))}
           </Dropdown>
+
+          <Link
+            to="/resources"
+            className={`${linkBase} ${active === "resources" ? activeCls : idleCls}`}
+          >
+            Resources
+          </Link>
 
           <Link
             to="/teacher-hub"
@@ -200,12 +200,6 @@ export function NavBar({ active }: { active?: Active }) {
                 ))}
               </div>
               <Link
-                to="/resources"
-                className={`${linkBase} ${active === "resources" ? activeCls : idleCls}`}
-              >
-                Resources
-              </Link>
-              <Link
                 to="/learn"
                 className={`${linkBase} ${active === "learn" ? activeCls : idleCls}`}
               >
@@ -225,6 +219,12 @@ export function NavBar({ active }: { active?: Active }) {
                   </Link>
                 ))}
               </div>
+              <Link
+                to="/resources"
+                className={`${linkBase} ${active === "resources" ? activeCls : idleCls}`}
+              >
+                Resources
+              </Link>
               <Link
                 to="/teacher-hub"
                 className={`${linkBase} ${active === "teacher-hub" ? activeCls : idleCls}`}

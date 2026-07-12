@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
-import { ExternalLink, Search, ImageIcon } from "lucide-react";
+import { ExternalLink, Search } from "lucide-react";
 import { PageShell } from "../components/layout/PageShell";
 import { RESOURCES, CATEGORIES, LEVELS, TYPES } from "../data/resources";
 
@@ -144,13 +144,6 @@ export default function Resources() {
               className="group flex flex-col overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md hover:border-blue-200"
               style={{ animationDelay: `${(i % 10) * 50}ms` }}
             >
-              <div className="relative flex aspect-[16/9] items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100 text-slate-300">
-                <ImageIcon className="h-8 w-8" />
-                <span className="absolute bottom-2 left-2 rounded bg-white/90 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">
-                  {r.site}
-                </span>
-              </div>
-
               <div className="flex flex-1 flex-col p-5">
                 <div className="flex items-start justify-between gap-2">
                   <div>
