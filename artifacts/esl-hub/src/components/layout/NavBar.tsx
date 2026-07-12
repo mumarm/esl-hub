@@ -43,7 +43,7 @@ function Dropdown({
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className={`${linkBase} ${active ? activeCls : idleCls} flex items-center gap-1`}
+        className={`${linkBase} ${active ? activeCls : idleCls} flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500`}
       >
         {label}
         <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} />
@@ -165,7 +165,7 @@ export function NavBar({ active }: { active?: Active }) {
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((v) => !v)}
-            className="rounded-lg border border-slate-200 p-2 text-slate-600 md:hidden"
+            className="rounded-lg border border-slate-200 p-2 text-slate-600 md:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
           >
             {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>

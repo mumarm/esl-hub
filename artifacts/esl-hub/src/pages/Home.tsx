@@ -65,12 +65,12 @@ export default function Home() {
       <section className="rounded-lg border border-slate-200 bg-white p-10 shadow-sm animate-in fade-in slide-in-from-bottom-4 duration-700">
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-blue-700">
-            <Sparkles className="h-3.5 w-3.5" /> Free English learning, all in one place
+            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" /> Free English learning, all in one place
           </span>
-          <h1 className="mt-4 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
+          <h1 className="mt-4 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl text-balance">
             Master English with{" "}
             <span className="bg-gradient-to-r from-blue-600 to-violet-500 bg-clip-text text-transparent">
-              lessons, resources & flashcards
+              lessons, resources &amp; flashcards
             </span>
           </h1>
           <p className="mt-4 text-lg text-slate-600">
@@ -123,7 +123,7 @@ export default function Home() {
                   {s.stat}
                 </span>
                 <span className="inline-flex items-center gap-1 text-sm font-medium text-blue-600 group-hover:gap-1.5 transition-all">
-                  Open <ArrowRight className="h-4 w-4" />
+                  Open <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </span>
               </div>
             </Link>
@@ -136,7 +136,7 @@ export default function Home() {
         <section className="mt-12 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-200">
           <div className="rounded-lg border border-amber-200 bg-amber-50/60 p-6 shadow-sm">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-amber-700">
-              <Lightbulb className="h-4 w-4" /> Did you know?
+              <Lightbulb className="h-4 w-4" aria-hidden="true" /> Did you know?
             </div>
             <p className="mt-3 text-lg leading-relaxed text-slate-800">{fact.back}</p>
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
@@ -145,7 +145,7 @@ export default function Home() {
                 onClick={shuffleFact}
                 className="inline-flex items-center gap-1.5 rounded-lg border border-amber-300 bg-white px-3 py-1.5 text-sm font-medium text-amber-700 hover:bg-amber-100 transition-colors"
               >
-                <Shuffle className="h-3.5 w-3.5" /> Show another
+                <Shuffle className="h-3.5 w-3.5" aria-hidden="true" /> Show another
               </button>
               <Link
                 to="/learn/facts"

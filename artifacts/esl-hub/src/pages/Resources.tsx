@@ -23,7 +23,7 @@ function Pill({
   return (
     <button
       onClick={onClick}
-      className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${tones[tone]}`}
+      className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-blue-500 ${tones[tone]}`}
     >
       {children}
     </button>
@@ -36,6 +36,7 @@ export default function Resources() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [activeLevel, setActiveLevel] = useState("All levels");
   const [activeType, setActiveType] = useState("All types");
+  const [sort, setSort] = useState<"featured" | "az">("featured");
 
   useEffect(() => {
     const params = new URLSearchParams(location.search);
@@ -53,7 +54,7 @@ export default function Resources() {
     if (activeLevel !== "All levels" && !r.levels.includes(activeLevel) && !r.levels.includes("All levels")) return false;
     if (activeType !== "All types" && r.type !== activeType) return false;
     return true;
-  });
+  }).sort((a, b) => sort === "az" ? a.title.localeCompare(b.title) : 0);
 
   return (
     <PageShell active="resources">
@@ -69,12 +70,14 @@ export default function Resources() {
       </div>
 
       <div className="relative mt-6 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-100">
-        <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+        <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden="true" />
         <input
+          type="search"
+          aria-label="Search resources"
           placeholder="Search 82+ resources by name, provider or topic…"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="h-11 w-full rounded-lg border border-slate-200 bg-white pl-10 pr-3 text-sm shadow-sm outline-none focus:border-blue-500 transition-colors"
+          className="h-11 w-full rounded-lg border border-slate-200 bg-white pl-10 pr-3 text-sm shadow-sm outline-none focus:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-500 transition-colors"
         />
       </div>
 
@@ -124,10 +127,14 @@ export default function Resources() {
         <span>
           Showing <strong className="text-slate-700">{filteredResources.length}</strong> of {RESOURCES.length} resources
         </span>
-        <select className="rounded-lg border border-slate-200 bg-white px-2 py-1 text-xs text-slate-700 outline-none">
-          <option>Sort: Featured</option>
-          <option>A → Z</option>
-          <option>Recently added</option>
+        <select
+          aria-label="Sort resources"
+          value={sort}
+          onChange={(e) => setSort(e.target.value as "featured" | "az")}
+          className="rounded-lg border border-slate-200 bg-white px-2 py-1 text-xs text-slate-700 outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+        >
+          <option value="featured">Sort: Featured</option>
+          <option value="az">A → Z</option>
         </select>
       </div>
 
